@@ -516,7 +516,7 @@
               img: 'assets/kpga_2025_summary.jpg',
               pressImg: 'assets/press_kpga_2025.jpg', pressLabel: '언론 노출',
               url: 'https://www.kpga.co.kr/medias/newsView/?postId=fd8d7a02-0b52-4d1e-93a1-be49344bc71d&srhTxt=%EA%B2%B0%EC%82%B0&year=2025&tourId=11', urlLabel: '원문보기',
-              articleUrl: 'https://m.sports.naver.com/golf/article/001/0015749080', articleLabel: '주요 기사 보기 ↗',
+              articleUrl: 'https://www.yna.co.kr/view/AKR20251118108500007', articleEmbed: true, articleLabel: '주요 기사 보기',
               point: '20개 대회의 기록·데이터를 총망라해 ‘옥태훈 5관왕’, 우승자 16명(최고령 김재호·최연소 김백준) 등 시즌 서사를 한눈에 정리한 데이터형 결산.'
             },
             {
@@ -540,7 +540,7 @@
               img: 'assets/kpga_shorts.jpg',
               pressImg: 'assets/press_kpga_shorts.jpg', pressLabel: '언론 노출',
               url: 'https://www.kpga.co.kr/medias/newsView/?postId=7fa37b44-7359-4964-bf29-4eab901c70b2&srhTxt=%EB%B0%98%EB%B0%94%EC%A7%80&year=2024&tourId=11', urlLabel: '원문보기',
-              articleUrl: 'https://m.sports.naver.com/golf/article/020/0003575873', articleLabel: '주요 기사 보기 ↗',
+              articleUrl: 'https://www.donga.com/news/Sports/article/all/20240710/125865933/1', articleEmbed: true, articleLabel: '주요 기사 보기',
               point: '56년 전통 변화의 혹서기 선수 보호 취지에 착용 규정 및 해외 주요 투어(DP월드·LIV·PGA 등) 사례 비교를 더해 화제성과 전문성을 동시 확보.'
             }
           ]
@@ -562,7 +562,7 @@
           pressImgExtra: 'assets/blager_print_clips.jpg',
           pressLabel: '언론 노출 · 지면 보도',
           articleLinks: [
-            { url: 'https://n.news.naver.com/mnews/article/025/0003543883?sid=101', label: '사진 기사 ↗' },
+            { url: 'https://www.joongang.co.kr/article/25452722', label: '사진 기사', embed: true },
             { url: 'https://n.news.naver.com/mnews/article/009/0005719969?sid=103', label: '보도 기사 ↗' }
           ]
         },
@@ -575,7 +575,7 @@
           result: 'KBS · SBS · MBN 등 주요 방송과 함께 다수 주요 매체 보도',
           video: 'assets/ev_yeon_news.mp4', videoPoster: 'assets/poster_yeon_news.jpg', videoLabel: '방송 뉴스 · 48초 (음성 포함)',
           pressImg: 'assets/press_ev_yeon_naver.jpg', pressLabel: '언론 노출',
-          articleUrl: 'https://n.news.naver.com/mnews/article/016/0002513153?sid=104', articleLabel: '주요 기사 보기 ↗'
+          articleUrl: 'https://biz.heraldcorp.com/article/10552132', articleEmbed: true, articleLabel: '주요 기사 보기'
         },
         {
           id: 'ev-awards', type: 'doc', name: '2022~2025 KPGA 제네시스 대상 시상식', isEvent: true,
@@ -585,7 +585,7 @@
           role: '현장 운영·동선 설계, 19개 부문 시상 큐시트·제작물 조율, 방송 중계 협업<br>(공로상 신설, 선수 기념품 제작 등 연도별 기획 포함)',
           result: '4년 연속 무사고 개최 · 약 400명 규모 · TV 생방송 중계',
           pressImg: 'assets/press_ev_genesis_naver.jpg', pressLabel: '언론 노출',
-          articleUrl: 'https://m.sports.naver.com/golf/article/011/0004555028', articleLabel: '주요 기사 보기 ↗'
+          articleUrl: 'https://www.yna.co.kr/view/AKR20251112140951007', articleEmbed: true, articleLabel: '주요 기사 보기'
         },
         {
           id: 'ev-announce', type: 'doc', name: 'KPGA 어나운스 키즈', isEvent: true,
@@ -596,7 +596,7 @@
           result: '가족 단위 관람객 유입 · 방송 중계 및 보도자료·SNS 바이럴 콘텐츠 확보',
           video: 'assets/ev_announce_kids.mp4', videoPoster: 'assets/poster_announce_kids.jpg', videoLabel: '현장 영상 (29초 · 음성 포함)',
           pressImg: 'assets/press_ev_announce_naver.jpg', pressLabel: '언론 노출',
-          articleUrl: 'https://m.sports.naver.com/golf/article/001/0015664290', articleLabel: '주요 기사 보기 ↗'
+          articleUrl: 'https://www.yna.co.kr/view/AKR20251002138700007', articleEmbed: true, articleLabel: '주요 기사 보기'
         },
         {
           id: 'ev-allstar', type: 'doc', name: 'KPGA 프로골프 구단리그', isEvent: true,
@@ -606,7 +606,7 @@
           role: '현장 운영 및 선수단 커뮤니케이션, 보도자료·현장 스케치·SNS 콘텐츠 연계',
           result: '구단별 팬덤·현장 응원 활성화 및 시즌 외 미디어 노출 확보',
           pressImg: 'assets/press_ev_allstar_naver.jpg', pressLabel: '언론 노출',
-          articleUrl: 'https://m.sports.naver.com/golf/article/468/0000917988', articleLabel: '주요 기사 보기 ↗'
+          articleUrl: 'https://www.sportsseoul.com/news/read/1195297', articleEmbed: true, articleLabel: '주요 기사 보기'
         }
       ]
     },
@@ -637,7 +637,7 @@
           ],
           mediaCols: 3,
           pressImg: 'assets/press_dm_shorts_naver.jpg', pressLabel: '언론 노출',
-          articleUrl: 'https://m.sports.naver.com/golf/article/468/0001199515', articleLabel: '주요 기사 보기 ↗'
+          articleUrl: 'https://www.sportsseoul.com/news/read/1568294', articleEmbed: true, articleLabel: '주요 기사 보기'
         },
         {
           id: 'dm-doc', type: 'doc', name: 'KPGA 최초 다큐 [온 앤 오프 그린]', isEvent: true, isDmFormat: true,
@@ -832,6 +832,9 @@
       pressHtml += '<div class="fql-press-head"><span class="fql-press-label">' + (node.pressLabel || '언론 노출') + '</span>';
       if (node.articleLinks && node.articleLinks.length) {
         pressHtml += '<div class="fql-press-links">' + node.articleLinks.map(function (l) {
+          if (l.embed) {
+            return '<button class="fql-press-link fql-press-link--btn" type="button" data-embed-url="' + l.url + '" data-embed-title="' + l.label.replace(/"/g, '&quot;') + '">' + l.label + '</button>';
+          }
           return '<a class="fql-press-link" href="' + l.url + '" target="_blank" rel="noopener noreferrer">' + l.label + '</a>';
         }).join('') + '</div>';
       } else if (node.articleUrl && node.articleEmbed) {

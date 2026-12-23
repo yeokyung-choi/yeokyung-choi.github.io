@@ -1429,10 +1429,15 @@
       var folderMap = { pr: 'pr', events: 'events', sns: 'sns' };
       var fk = folderMap[parts[1]] || 'pr';
       currentFinderFolder = fk;
-      expandedFolders[fk] = true;
-      selectedTreeId = fk === 'pr' ? 'pr-hankook' : fk;
-      openWin('finder', false);
+      if (fk === 'pr') {
+        finderExpanded.pr = true; finderExpanded['pr-hankook'] = true; finderExpanded['pr-kpga'] = false; selectedTreeId = 'pr-hankook';
+      } else if (fk === 'events') {
+        finderExpanded.events = true; selectedTreeId = 'ev-barager';
+      } else if (fk === 'sns') {
+        finderExpanded.sns = true; selectedTreeId = 'dm-overview';
+      }
       renderFinder();
+      openWin('finder', false);
       var titleMap = { pr: 'PR', events: 'Events', sns: 'Digital Marketing' };
       if (titleEl) titleEl.textContent = titleMap[fk] || 'Finder';
     } else if (parts[0] === 'win') {

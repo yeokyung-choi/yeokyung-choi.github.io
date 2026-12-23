@@ -3897,24 +3897,37 @@ a.fql-media-card:hover .fql-media-frame { border-color: var(--accent, #2f6b55); 
   word-break: keep-all;
 }
 
-/* Q&A Accordion Window (v10.5) */
-.qa-win-body { padding: 18px 20px; }
+/* Q&A Accordion Window — Authentic iPhone / macOS Apple Notes Style (v11.0) */
+.qa-win-body {
+  padding: 20px 22px;
+  background: #fdfbf3;
+  background-image: linear-gradient(to bottom, transparent 31px, rgba(212, 198, 150, 0.22) 32px);
+  background-size: 100% 32px;
+  color: #2b271c;
+}
 .qa-wrap { display: flex; flex-direction: column; gap: 12px; }
-.qa-head { display: flex; align-items: baseline; gap: 8px; padding-bottom: 8px; border-bottom: 0.5px solid var(--border-subtle); }
-.qa-head h3 { margin: 0; font-size: 18px; letter-spacing: -0.02em; }
-.qa-head span { font-size: 12px; color: var(--text-tertiary); font-weight: 600; }
-.qa-list { display: flex; flex-direction: column; gap: 8px; }
+.qa-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #f4c430;
+}
+.qa-head h3 { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: #1c1912; }
+.qa-head span { font-size: 12px; color: #a17c00; font-weight: 700; }
+.qa-list { display: flex; flex-direction: column; gap: 0; border-top: 0.5px solid rgba(180, 160, 95, 0.35); }
 .qa-item {
-  border: 0.5px solid var(--border-subtle);
-  border-radius: 10px;
-  background: var(--bg-surface);
+  border: none;
+  border-bottom: 0.5px solid rgba(180, 160, 95, 0.38);
+  border-radius: 0;
+  background: transparent;
   overflow: hidden;
 }
 .qa-item summary {
-  padding: 12px 14px;
-  font-size: 13.5px;
+  padding: 13px 6px;
+  font-size: 13.8px;
   font-weight: 700;
-  color: var(--text-primary);
+  color: #1f1b13;
   cursor: pointer;
   list-style: none;
   display: flex;
@@ -3923,28 +3936,117 @@ a.fql-media-card:hover .fql-media-frame { border-color: var(--accent, #2f6b55); 
   gap: 8px;
 }
 .qa-item summary::-webkit-details-marker { display: none; }
-.qa-item summary::after { content: '▸'; color: var(--text-tertiary); font-size: 12px; transition: transform .18s; }
+.qa-item summary::after { content: '›'; color: #c49600; font-size: 17px; font-weight: 600; transition: transform .18s; }
 .qa-item[open] summary::after { transform: rotate(90deg); }
 .qa-answer {
-  padding: 0 14px 13px;
-  font-size: 12.8px;
-  line-height: 1.65;
-  color: var(--text-secondary);
+  padding: 0 8px 14px;
+  font-size: 13px;
+  line-height: 1.68;
+  color: #3f392a;
 }
 .qa-cta {
-  margin-top: 6px;
-  padding: 12px 14px;
+  margin-top: 10px;
+  padding: 11px 14px;
   border-radius: 10px;
-  background: var(--bg-card);
-  border: 0.5px solid var(--border-subtle);
+  background: rgba(255, 212, 59, 0.16);
+  border: 0.5px solid rgba(217, 164, 0, 0.38);
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
   font-size: 12.5px;
-  font-weight: 600;
-  color: var(--text-secondary);
+  font-weight: 700;
+  color: #3d330f;
 }
+
+/* Safari Profile & Contact — v11.0 sleek bottom contact strip */
+.pc-contact-bar {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.pc-contact-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: var(--bg-surface);
+  border: 0.5px solid var(--border-subtle);
+}
+.pc-contact-info { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.pc-contact-info small { font-size: 10px; font-weight: 800; color: var(--text-tertiary); letter-spacing: 0.05em; }
+.pc-contact-info strong { font-size: 13.5px; color: var(--text-primary); letter-spacing: -0.01em; white-space: nowrap; }
+.pc-contact-btns { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
+
+/* Digital Marketing Title Icons */
+.dm-title-row { display: flex; align-items: center; justify-content: flex-start; gap: 9px; margin-bottom: 8px; }
+.dm-title-row .dm-overview-title { margin: 0; }
+.dm-title-icons { display: inline-flex; align-items: center; gap: 6px; }
+
+/* ESG Custom Layout */
+.fql-esg-title { margin: 0 0 8px; font-size: 16.5px; font-weight: 800; color: var(--text-primary); letter-spacing: -0.02em; }
+.fql-esg-clip { margin-top: 12px; display: flex; flex-direction: column; gap: 8px; }
+.fql-esg-btn-row { display: flex; justify-content: flex-end; }
+
+/* Events Extra Print Clip & Multiple Links */
+.fql-press-links { display: inline-flex; align-items: center; gap: 10px; }
+.fql-press-img--extra { margin-top: 10px; }
+
+/* Inline YouTube Embed & Playable Media Buttons */
+.fql-yt-inline {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #000;
+  border: 0.5px solid var(--border-subtle);
+}
+.fql-yt-inline iframe { width: 100%; height: 100%; border: 0; display: block; }
+.fql-media-btn {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+}
+.fql-media-frame { position: relative; }
+.fql-play-badge {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.68);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  padding-left: 2px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: transform .16s ease, background .16s ease;
+}
+.fql-media-btn:hover .fql-play-badge { transform: translate(-50%, -50%) scale(1.08); background: #e62117; }
+
+/* Reader iframe embed */
+.reader-embed-wrap {
+  width: 100%;
+  height: calc(100% - 4px);
+  min-height: 460px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+  border: 0.5px solid var(--border-subtle);
+}
+.reader-embed-wrap iframe { width: 100%; height: 100%; min-height: 460px; border: 0; display: block; }
+.reader-body:has(#readerEmbedWrap:not([hidden])) { padding: 8px; overflow: hidden; display: flex; flex-direction: column; }
 
 /* Safari Profile & Contact (v10.5) */
 .pc-hero {

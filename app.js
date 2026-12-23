@@ -24,28 +24,19 @@
     { src: 'assets/barager-news.jpg', title: 'B라거 제로 공식 보도자료', album: 'pr', date: '2026.08.12', outlet: '한국타이어', url: 'https://www.hankooktire.com/kr/ko/company/media-list/media-detail.633724.html' },
     { src: 'assets/yeon-coverage-1.jpg', title: '연덕춘 기록 정정 보도 캡처 1', album: 'pr', date: '2025.08.12', outlet: '연합뉴스', url: 'https://www.yna.co.kr/view/AKR20250812072300007' },
     { src: 'assets/yeon-coverage-2.jpg', title: '연덕춘 기록 정정 보도 캡처 2', album: 'pr', date: '2025.08.12', outlet: 'SBS 뉴스', url: 'https://news.sbs.co.kr/news/endPage.do?news_id=N1008214262' },
-    { src: 'assets/article-kickoff.jpg', title: '지속가능 소재 타이어 킥오프', album: 'pr', date: '2026.06.05', outlet: '머니투데이', url: 'https://www.mt.co.kr/industry/2026/06/05/2026060513344610314' },
-    { src: 'assets/article-gum.jpg', title: '롯데웰푸드 졸음번쩍 껌 콜라보', album: 'pr', date: '2026.07.28', outlet: '연합뉴스', url: 'https://www.yna.co.kr/view/AKR20260728056200030' },
-    { src: 'assets/article-beach.jpg', title: '망상해수욕장 타이어보이·튜브숍', album: 'pr', date: '2026.08.10', outlet: '매일경제', url: 'https://www.mk.co.kr/news/business/12122785' },
-    { src: 'assets/article-reddot.jpg', title: '2026 레드닷 디자인 어워드 6관왕', album: 'pr', date: '2026.08.26', outlet: '헤럴드경제', url: 'https://biz.heraldcorp.com/article/10852351' },
     { src: 'assets/coverage-1.jpg', title: 'KPGA 개막전 이상엽 역전 우승', album: 'pr', date: '2026.04.19', outlet: '데일리안', url: 'https://www.dailian.co.kr/news/view/1635285/' },
     { src: 'assets/coverage-2.jpg', title: '모두를 위한 KPGA 선수권대회', album: 'pr', date: '2025.06.21', outlet: '스포츠동아', url: 'https://sports.donga.com/sports/article/all/20250621/131853796/1' },
-    { src: 'assets/coverage-3.jpg', title: 'KPGA × 라쉬반 투어 파트너 협약', album: 'pr', date: '2025.08.01', outlet: '연합뉴스', url: 'https://www.yna.co.kr/view/AKR20250801055000007' },
-    { src: 'assets/coverage-4.jpg', title: '렉서스 마스터즈 개막 기자간담회', album: 'pr', date: '2025.10.29', outlet: '스포츠동아', url: 'https://sports.donga.com/sports/article/all/20251029/132662777/1' },
 
     { src: 'assets/ig-before-feed.jpg', title: '인스타그램 BEFORE 피드', album: 'sns', date: '2023' },
     { src: 'assets/ig-after-feed.jpg', title: '인스타그램 AFTER 피드 (템플릿 5종)', album: 'sns', date: '2025' },
     { src: 'assets/ig-before-profile.jpg', title: '인스타그램 BEFORE 프로필', album: 'sns', date: '2023' },
     { src: 'assets/ig-after-profile.jpg', title: '인스타그램 AFTER 프로필 (3만)', album: 'sns', date: '2025' },
-    { src: 'assets/ig-before-post.jpg', title: '인스타그램 BEFORE 게시물', album: 'sns', date: '2023' },
-    { src: 'assets/ig-after-post.jpg', title: '인스타그램 AFTER 카드뉴스', album: 'sns', date: '2025' },
 
     { src: 'assets/yt-before.jpg', title: '유튜브 BEFORE 채널', album: 'yt', date: '2023' },
     { src: 'assets/yt-after.jpg', title: '유튜브 AFTER 채널', album: 'yt', date: '2025' },
     { src: 'assets/yt-thumb-1m-vertical.jpg', title: '이태훈 숏폼 (109만 조회 1위)', album: 'yt', date: '2025' },
     { src: 'assets/yt-thumb-doc.jpg', title: 'KPGA 다큐 온 앤 오프 그린', album: 'yt', date: '2026.04.13' },
-    { src: 'assets/yt-thumb-skills.jpg', title: 'KPGA 스킬스 챌린지 3클럽', album: 'yt', date: '2026.03.11' },
-    { src: 'assets/yt-thumb-blind.jpg', title: 'KPGA 스킬스 챌린지 블라인드 퍼트', album: 'yt', date: '2026.03.04' }
+    { src: 'assets/yt-thumb-skills.jpg', title: 'KPGA 스킬스 챌린지 3클럽', album: 'yt', date: '2026.03.11' }
   ];
 
   var FINDER_ITEMS = [
@@ -61,14 +52,8 @@
     { name: '제네시스 대상 시상식', folder: 'events', type: 'img', src: 'assets/awards-group.jpg', target: 'case:awards', meta: '약 400명(368석) · 생방송 88분' },
     { name: 'KPGA 팬 이벤트', folder: 'events', type: 'img', src: 'assets/allstar-hifive.jpg', target: 'case:fans', meta: '2022~2026.05' },
 
-    { name: '지속가능 소재 킥오프', folder: 'pr', type: 'img', src: 'assets/article-kickoff.jpg', target: 'safari:pr:corp', meta: '2026.06.05 · 기업 PR' },
-    { name: '졸음번쩍 껌 콜라보', folder: 'pr', type: 'img', src: 'assets/article-gum.jpg', target: 'safari:pr:corp', meta: '2026.07.28 · 기업 PR' },
-    { name: '망상해수욕장 타이어보이', folder: 'pr', type: 'img', src: 'assets/article-beach.jpg', target: 'safari:pr:corp', meta: '2026.08.10 · 기업 PR' },
-    { name: '레드닷 어워드 6관왕', folder: 'pr', type: 'img', src: 'assets/article-reddot.jpg', target: 'safari:pr:corp', meta: '2026.08.26 · 기업 PR' },
     { name: '이상엽 개막전 우승', folder: 'pr', type: 'img', src: 'assets/coverage-1.jpg', target: 'safari:pr:sport', meta: '2026.04.19 · 스포츠 PR' },
     { name: 'KPGA 선수권대회', folder: 'pr', type: 'img', src: 'assets/coverage-2.jpg', target: 'safari:pr:sport', meta: '2025.06.21 · 스포츠 PR' },
-    { name: '라쉬반 파트너 협약', folder: 'pr', type: 'img', src: 'assets/coverage-3.jpg', target: 'safari:pr:sport', meta: '2025.08.01 · 스포츠 PR' },
-    { name: '렉서스 마스터즈 개막', folder: 'pr', type: 'img', src: 'assets/coverage-4.jpg', target: 'safari:pr:sport', meta: '2025.10.29 · 스포츠 PR' },
 
     { name: 'IG BEFORE 피드', folder: 'sns', type: 'img', src: 'assets/ig-before-feed.jpg', target: 'ql:assets/ig-before-feed.jpg', meta: 'Instagram · Before' },
     { name: 'IG AFTER 피드', folder: 'sns', type: 'img', src: 'assets/ig-after-feed.jpg', target: 'ql:assets/ig-after-feed.jpg', meta: 'Instagram · After' },
@@ -484,32 +469,33 @@
               id: 'doc-hke-1', type: 'doc', name: '[수상] 제52회 국가품질경영대회 대통령 표창 등 8점 수상', date: '2026.11.26', shortDate: '26.11', kind: '보도자료', tag: '국가 포상',
               img: 'assets/hk_quality_award.jpg',
               pressImg: 'assets/press_hk_quality.jpg', pressLabel: '언론 노출',
-              articleUrl: 'https://www.news1.kr/industry/auto-industry/6366595', articleLabel: '주요 기사 보기 ↗',
+              articleUrl: 'https://n.news.naver.com/mnews/article/014/0005610020?sid=101', articleLabel: '주요 기사 보기 ↗',
               point: '단순 수상 소식이 아닌 대통령·장관 표창 강조를 통해 ‘국가 단위 품질 경영 성과’로 포지셔닝.',
-              url: 'https://www.hankooktire.com/kr/ko/company/media-list/media-detail.634194.html', urlLabel: '원문보기 ↗'
+              url: 'https://www.hankooktire.com/kr/ko/company/media-list/media-detail.634194.html', urlLabel: '원문보기'
             },
             {
               id: 'doc-hkb-3', type: 'doc', name: '[브랜드콜라보] 롯데웰푸드 협업 ‘졸음번쩍 껌’ 콜라보 제품 출시', date: '2026.07.28', shortDate: '26.07', kind: '보도자료', tag: '브랜드콜라보',
               img: 'assets/hk_lotte_gum.jpg',
               pressImg: 'assets/press_hk_lotte_gum.jpg', pressLabel: '언론 노출',
-              articleUrl: 'https://www.yna.co.kr/view/AKR20260728056200030', articleLabel: '주요 기사 보기 ↗',
+              articleUrl: 'https://www.gpkorea.com/news/articleView.html?idxno=145136', articleLabel: '주요 기사 보기 ↗',
               point: '이종산업 협업 기획 의도와 함께 휴가철 안전운전 캠페인 메시지 강화.',
-              url: 'https://www.hankooktire.com/kr/ko/company/media-list/media-detail.633646.html', urlLabel: '원문보기 ↗'
+              url: 'https://www.hankooktire.com/kr/ko/company/media-list/media-detail.633646.html', urlLabel: '원문보기'
             },
             {
               id: 'doc-hkp-3', type: 'doc', name: '[전시] 세계 최대 상용차 전시회 ‘IAA 트랜스포테이션 2026’ 성료', date: '2026.09.21', shortDate: '26.09', kind: '보도자료', tag: '글로벌 전시',
               img: 'assets/hk_iaa_th51.jpg',
               pressImg: 'assets/press_hk_iaa.jpg', pressLabel: '언론 노출',
-              articleUrl: 'https://www.autodaily.co.kr/news/articleView.html?idxno=600606', articleLabel: '주요 기사 보기 ↗',
+              articleUrl: 'https://n.news.naver.com/mnews/article/119/0003134860?sid=101', articleLabel: '주요 기사 보기 ↗',
               point: '글로벌 상용차 전시회 참가 의의와 한국타이어의 상용차 타이어 기술력을 국내 시장 관점으로 효과적으로 전달.',
-              url: 'https://www.hankooktire.com/kr/ko/company/media-list/media-detail.633899.html', urlLabel: '원문보기 ↗'
+              url: 'https://www.hankooktire.com/kr/ko/company/media-list/media-detail.633899.html', urlLabel: '원문보기'
             },
             {
               id: 'doc-hke-4', type: 'doc', name: '[ESG] 타이어가 만드는 선순환… 환경과 지역사회를 잇다', date: '2026.12.14', shortDate: '26.12', kind: '기획자료', tag: 'ESG · 평판',
-              img: 'assets/press_hk_esg_metro.png',
+              isEsgCustom: true,
+              pressImg: 'assets/press_hk_esg_metro.jpg',
               outlet: '메트로신문',
-              articleUrl: 'https://m.metroseoul.co.kr/article/20261214500020', articleLabel: '주요 기사 보기 ↗',
-              point: '2025/26 ESG 보고서·금산공장 자가소비형 태양광·FIA 3-Star 등 분산된 친환경 성과를 기획 기사로 구조화.',
+              articleUrl: 'https://m.metroseoul.co.kr/article/20261214500020', articleLabel: '기사 보기 ↗',
+              point: '2025/26 ESG 보고서·금산공장 자가소비형 태양광·FIA 3-Star 등 한국타이어의 친환경, ESG 성과를 기획자료로 구조화 및 언론사 피칭',
               reader: 'hk_esg_pitch', readerLabel: '원문보기'
             }
           ]
@@ -529,31 +515,32 @@
               id: 'doc-kpga-1', type: 'doc', name: '[결산] 2025 시즌 KPGA 투어 총 결산', date: '2025.11.18', shortDate: '25.11', kind: '보도자료', tag: '투어 결산',
               img: 'assets/kpga_2025_summary.jpg',
               pressImg: 'assets/press_kpga_2025.jpg', pressLabel: '언론 노출',
-              url: 'https://www.kpga.co.kr/medias/newsView/?postId=fd8d7a02-0b52-4d1e-93a1-be49344bc71d&srhTxt=%EA%B2%B0%EC%82%B0&year=2025&tourId=11', urlLabel: '원문보기 ↗',
-              articleUrl: 'https://www.yna.co.kr/view/AKR20251118108500007', articleLabel: '주요 기사 보기 ↗',
+              url: 'https://www.kpga.co.kr/medias/newsView/?postId=fd8d7a02-0b52-4d1e-93a1-be49344bc71d&srhTxt=%EA%B2%B0%EC%82%B0&year=2025&tourId=11', urlLabel: '원문보기',
+              articleUrl: 'https://m.sports.naver.com/golf/article/001/0015749080', articleLabel: '주요 기사 보기 ↗',
               point: '20개 대회의 기록·데이터를 총망라해 ‘옥태훈 5관왕’, 우승자 16명(최고령 김재호·최연소 김백준) 등 시즌 서사를 한눈에 정리한 데이터형 결산.'
             },
             {
               id: 'doc-sign-1', type: 'doc', name: '[조인식] KPGT-렉서스코리아, ‘2025 렉서스 마스터즈’ 개최 조인식', date: '2025.02.20', shortDate: '25.02', kind: '보도자료', tag: '조인식',
               img: 'assets/kpga_lexus_masters.jpg',
               pressImg: 'assets/press_kpga_lexus.jpg', pressLabel: '언론 노출',
-              url: 'https://www.kpga.co.kr/medias/newsView/?postId=116c4acd-c3e3-43de-873f-df5c31e171c7&page=2&srhTxt=%EB%A0%89%EC%84%9C%EC%8A%A4&year=2025&tourId=11', urlLabel: '원문보기 ↗',
-              articleUrl: 'https://sports.donga.com/sports/article/all/20251029/132662777/1', articleLabel: '주요 기사 보기 ↗',
+              url: 'https://www.kpga.co.kr/medias/newsView/?postId=116c4acd-c3e3-43de-873f-df5c31e171c7&page=2&srhTxt=%EB%A0%89%EC%84%9C%EC%8A%A4&year=2025&tourId=11', urlLabel: '원문보기',
+              articleUrl: 'https://m.sports.naver.com/golf/article/005/0001758611', articleLabel: '주요 기사 보기 ↗',
               point: '렉서스 복합문화공간 커넥트투 조인식을 통해 총상금 10억 원 규모와 ‘17번 홀 마스터즈 라운지·하이파이브 존’ 등 팬 친화 대회 이미지를 부각.'
             },
             {
               id: 'doc-feat-2', type: 'doc', name: '[기획] 을사년 ‘푸른 뱀의 해’… KPGA 투어 뱀띠 선수는 누구?', date: '2025.01.03', shortDate: '25.01', kind: '기획 보도', tag: '신년 기획',
               img: 'assets/kpga_snake_1.jpg',
               pressImg: 'assets/press_kpga_snake.jpg', pressLabel: '언론 노출',
-              url: 'https://www.kpga.co.kr/medias/newsView/?postId=50b7ff46-7551-4dda-9bba-f43f3d143d70&srhTxt=%EC%9D%84%EC%82%AC%EB%85%84&year=2025&tourId=11', urlLabel: '원문보기 ↗',
-              articleUrl: 'https://www.geconomy.co.kr/news/article.html?no=293094', articleLabel: '주요 기사 보기 ↗',
+              url: 'https://www.kpga.co.kr/medias/newsView/?postId=50b7ff46-7551-4dda-9bba-f43f3d143d70&srhTxt=%EC%9D%84%EC%82%AC%EB%85%84&year=2025&tourId=11', urlLabel: '원문보기',
+              articleUrl: 'https://m.sports.naver.com/golf/article/396/0000697085', articleLabel: '주요 기사 보기 ↗',
               point: '새해 시즌 오프너로 1989년생 베테랑(김영수·양지호)과 2001년생 차세대(김민규·조우영·최승빈·김백준 등)를 묶어 기대감을 높인 시즌 기획.'
             },
             {
               id: 'doc-feat-3', type: 'doc', name: '[기획] KPGA 투어, ‘군산CC 오픈’ 역대 최초 반바지 착용 허용', date: '2024.07.10', shortDate: '24.07', kind: '기획 보도', tag: '화제성 기획',
               img: 'assets/kpga_shorts.jpg',
               pressImg: 'assets/press_kpga_shorts.jpg', pressLabel: '언론 노출',
-              url: 'https://www.kpga.co.kr/medias/newsView/?postId=7fa37b44-7359-4964-bf29-4eab901c70b2&srhTxt=%EB%B0%98%EB%B0%94%EC%A7%80&year=2024&tourId=11', urlLabel: '원문보기 ↗',
+              url: 'https://www.kpga.co.kr/medias/newsView/?postId=7fa37b44-7359-4964-bf29-4eab901c70b2&srhTxt=%EB%B0%98%EB%B0%94%EC%A7%80&year=2024&tourId=11', urlLabel: '원문보기',
+              articleUrl: 'https://m.sports.naver.com/golf/article/020/0003575873', articleLabel: '주요 기사 보기 ↗',
               point: '56년 전통 변화의 혹서기 선수 보호 취지에 착용 규정 및 해외 주요 투어(DP월드·LIV·PGA 등) 사례 비교를 더해 화제성과 전문성을 동시 확보.'
             }
           ]
@@ -570,18 +557,25 @@
           concept: '타이어 브랜드와 무알콜 맥주(0.00%)를 ‘안전운전’ 메시지로 연결한 이색 협업 포토콜',
           role: '컨셉·동선 기획, 사진부 취재요청문·협업사 보도자료 작성 및 배포, 현장 미디어 응대',
           result: '사진부 17개사 참석 · 총 108건 보도<br>(지면 4 · 온라인 104 / 사진부 59 · 산업부 39 · 유통 10)',
-          pressImg: 'assets/press_ev_barager_naver.jpg', pressLabel: '언론 노출'
+          ytEmbed: { id: 'vNyaPzVZqg4', title: '[MBN 뉴스7] 맥주 만든 타이어 회사…B라거 제로 보도', label: 'MBN 뉴스7 방송 보도 (2:04)' },
+          pressImg: 'assets/press_ev_barager_naver.jpg',
+          pressImgExtra: 'assets/blager_print_clips.jpg',
+          pressLabel: '언론 노출 · 지면 보도',
+          articleLinks: [
+            { url: 'https://n.news.naver.com/mnews/article/025/0003543883?sid=101', label: '사진 기사 ↗' },
+            { url: 'https://n.news.naver.com/mnews/article/009/0005719969?sid=103', label: '보도 기사 ↗' }
+          ]
         },
         {
           id: 'ev-yeon', type: 'doc', name: '故 연덕춘 고문 기록 복원 · 트로피 공개 행사', isEvent: true,
           imgs: ['assets/ev_yeon_1.jpg', 'assets/ev_yeon_2.jpg'],
           copy: '1941년 지워진 이름, 2025년 되찾다',
-          concept: '광복절 사흘 전(2025.08.12) 서울 한국프레스센터에서 대한민국 1호 프로골퍼 故 연덕춘 고문의 1941년 일본오픈 기록 정정 및 복원 트로피를 공개한 역사 복원 행사',
+          concept: '서울 한국프레스센터에서 대한민국 1호 프로골퍼 故 연덕춘 고문의 1941년 일본오픈 기록 정정 및 복원 트로피를 공개한 역사 복원 행사',
           role: '행사 운영·사회자 시나리오 작성, 언론 초청 및 취재 지원, 방송·지면 보도 확산 연계',
           result: 'KBS · SBS · MBN 등 주요 방송과 함께 다수 주요 매체 보도',
-          video: 'assets/ev_yeon_news.mp4', videoLabel: '방송 뉴스 클립 (48초 · 음성 포함)',
+          video: 'assets/ev_yeon_news.mp4', videoPoster: 'assets/poster_yeon_news.jpg', videoLabel: '방송 뉴스 클립 (48초 · 음성 포함)',
           pressImg: 'assets/press_ev_yeon_naver.jpg', pressLabel: '언론 노출',
-          articleUrl: 'https://www.yna.co.kr/view/AKR20250812072300007', articleLabel: '연합뉴스 보도 ↗'
+          articleUrl: 'https://n.news.naver.com/mnews/article/016/0002513153?sid=104', articleLabel: '주요 기사 보기 ↗'
         },
         {
           id: 'ev-awards', type: 'doc', name: '2022~2025 KPGA 제네시스 대상 시상식', isEvent: true,
@@ -590,7 +584,8 @@
           concept: '한 시즌을 마무리하며 선수·관계자·미디어가 한자리에 모이는 KPGA 연말 공식 시상식',
           role: '현장 운영·동선 설계, 19개 부문 시상 큐시트·제작물 조율, 방송 중계 협업<br>(공로상 신설, 선수 기념품 제작 등 연도별 기획 포함)',
           result: '4년 연속 무사고 개최 · 약 400명 규모 · TV 생방송 중계',
-          pressImg: 'assets/press_ev_genesis_naver.jpg', pressLabel: '언론 노출'
+          pressImg: 'assets/press_ev_genesis_naver.jpg', pressLabel: '언론 노출',
+          articleUrl: 'https://m.sports.naver.com/golf/article/011/0004555028', articleLabel: '주요 기사 보기 ↗'
         },
         {
           id: 'ev-announce', type: 'doc', name: 'KPGA 어나운스 키즈', isEvent: true,
@@ -599,8 +594,9 @@
           concept: '대회 최종라운드 1번 홀 티잉 구역에서 8~12세 어린이가 선수의 이름과 주요 성적을 직접 호명하는 팬 친화형 오프닝 프로그램 (골프존 오픈 · KPGA 경북오픈 등 운영)',
           role: '프로그램 기획 및 운영 전반<br>SNS 모집·보호자 동의 접수, 선발·개별 안내, 당일 비표·현장 리허설·선수단 기념촬영 진행, 사후 보도·SNS 콘텐츠 연계',
           result: '가족 단위 관람객 유입 · 방송 중계 및 보도자료·SNS 바이럴 콘텐츠 확보',
-          video: 'assets/ev_announce_kids.mp4', videoLabel: '현장 영상 (29초 · 음성 포함)',
-          pressImg: 'assets/press_ev_announce_naver.jpg', pressLabel: '언론 노출'
+          video: 'assets/ev_announce_kids.mp4', videoPoster: 'assets/poster_announce_kids.jpg', videoLabel: '현장 영상 (29초 · 음성 포함)',
+          pressImg: 'assets/press_ev_announce_naver.jpg', pressLabel: '언론 노출',
+          articleUrl: 'https://m.sports.naver.com/golf/article/001/0015664290', articleLabel: '주요 기사 보기 ↗'
         },
         {
           id: 'ev-allstar', type: 'doc', name: 'KPGA 프로골프 구단리그', isEvent: true,
@@ -609,7 +605,8 @@
           concept: '개인 중심 스포츠에 구단 포맷을 접목해 KPGA 프로골프 구단리그 창설 및 올스타전, 더파이널 개최',
           role: '현장 운영 및 선수단 커뮤니케이션, 보도자료·현장 스케치·SNS 콘텐츠 연계',
           result: '구단별 팬덤·현장 응원 활성화 및 시즌 외 미디어 노출 확보',
-          pressImg: 'assets/press_ev_allstar_naver.jpg', pressLabel: '언론 노출'
+          pressImg: 'assets/press_ev_allstar_naver.jpg', pressLabel: '언론 노출',
+          articleUrl: 'https://m.sports.naver.com/golf/article/468/0000917988', articleLabel: '주요 기사 보기 ↗'
         }
       ]
     },
@@ -632,37 +629,39 @@
           id: 'dm-short', type: 'doc', name: '중계 영상 기반 숏폼', isEvent: true, isDmFormat: true,
           concept: '긴 중계 영상에서 화제성·감정선이 살아 있는 순간을 60초 세로 숏폼으로 재가공',
           role: '이슈 컷 선정, 숏폼 제목·자막 기획 및 업로드, 시즌 결산 보도자료 연계',
-          result: '이태훈 숏폼 영상 SNS 100만 조회 기록 · 보도자료 배포를 통한 주요 매체 노출',
+          result: '숏폼 영상 SNS 100만 조회 기록 · 보도자료 배포를 통한 주요 매체 노출',
           mediaItems: [
-            { src: 'assets/yt-thumb-1m-vertical.jpg', title: '이태훈 · 그림 같은 어프로치', url: 'https://www.youtube.com/shorts/KNZN_p-Iaqw', aspect: '9 / 16' },
-            { src: 'assets/yt_short_anbyeonghun.jpg', title: '안병훈 · 감동적인 우승 순간', url: 'https://www.youtube.com/shorts/u05V-ybJwKs', aspect: '9 / 16' },
-            { src: 'assets/yt_short_3.jpg', title: '김재호 · 아버지와 함께 만든 버디', url: 'https://www.youtube.com/shorts/OpzQzDo4an8', aspect: '9 / 16' }
+            { src: 'assets/yt-thumb-1m-vertical.jpg', title: '이태훈 · 그림 같은 어프로치', ytId: 'KNZN_p-Iaqw', url: 'https://www.youtube.com/shorts/KNZN_p-Iaqw', aspect: '9 / 16' },
+            { src: 'assets/yt_short_anbyeonghun.jpg', title: '안병훈 · 감동적인 우승 순간', ytId: 'u05V-ybJwKs', url: 'https://www.youtube.com/shorts/u05V-ybJwKs', aspect: '9 / 16' },
+            { src: 'assets/yt_short_3.jpg', title: '김재호 · 아버지와 함께 만든 버디', ytId: 'OpzQzDo4an8', url: 'https://www.youtube.com/shorts/OpzQzDo4an8', aspect: '9 / 16' }
           ],
           mediaCols: 3,
-          pressImg: 'assets/press_dm_shorts_naver.jpg', pressLabel: '언론 노출'
+          pressImg: 'assets/press_dm_shorts_naver.jpg', pressLabel: '언론 노출',
+          articleUrl: 'https://m.sports.naver.com/golf/article/468/0001199515', articleLabel: '주요 기사 보기 ↗'
         },
         {
           id: 'dm-doc', type: 'doc', name: 'KPGA 최초 다큐 [온 앤 오프 그린]', isEvent: true, isDmFormat: true,
-          concept: '경기 결과 중심 보도를 넘어, 선수의 일상과 도전 서사를 인터뷰로 담아낸 KPGA 최초 오리지널 다큐멘터리',
-          role: '기획안 작성, 출연 선수 섭외·구성 조율, 공개 전후 티저·인스타그램 연계 홍보',
-          result: '투어 대표 선수 팬덤 강화 및 경기 외 장기 소비 콘텐츠 확보',
+          concept: '중계·하이라이트로만 소비되던 선수들을, 경기 밖 서사와 고민이 담긴 브랜드 콘텐츠로 확장한 KPGA 최초 오리지널 다큐멘터리',
+          role: '기획안 작성, 출연 선수 섭외·질문지 구성, 촬영 현장 동행, 티저·본편 인스타그램 릴스 확산',
+          result: 'KPGA 최초 다큐멘터리 시리즈 포맷 정착 · 대표 선수 팬덤 강화 및 장기 소비 콘텐츠 확보',
           mediaItems: [
-            { src: 'assets/yt_doc_2.jpg', title: '김비오 · 끊임없는 도전 (34:15)', url: 'https://youtu.be/0wEgBHL-o_I', aspect: '16 / 9' },
-            { src: 'assets/yt-thumb-doc.jpg', title: '김홍택 · 멈추지 않는 여정 (28:33)', url: 'https://www.youtube.com/watch?v=MCO0zLfC4VI', aspect: '16 / 9' }
+            { src: 'assets/yt_doc_2.jpg', title: '김비오 · 끊임없는 도전 (34:15)', ytId: '0wEgBHL-o_I', url: 'https://youtu.be/0wEgBHL-o_I', aspect: '16 / 9' },
+            { src: 'assets/yt-thumb-doc.jpg', title: '김홍택 · 멈추지 않는 여정 (28:33)', ytId: 'MCO0zLfC4VI', url: 'https://www.youtube.com/watch?v=MCO0zLfC4VI', aspect: '16 / 9' }
           ],
           mediaCols: 2
         },
         {
           id: 'dm-skills', type: 'doc', name: '예능형 기획 콘텐츠', isEvent: true, isDmFormat: true,
-          concept: '진지한 투어 이미지에서 벗어나 선수의 친근함과 재치를 끌어내는 미션·토크형 예능 포맷',
-          role: '콘셉트 기획, 출연진 섭외·촬영 현장 지원, 썸네일·제목 톤앤매너 조율',
-          result: '젊은·신규 시청자 접점 확대 및 채널 내 댓글·공유 반응 활성화',
+          concept: '진중한 종목 이미지를 낮추고 신규·MZ 팬 유입을 노린 가볍고 친근한 미션·토크형 예능 포맷',
+          role: '룰·미션 설계, 출연진 섭외·촬영 소품 및 자막 톤 기획, 유튜브·인스타그램 멀티 채널 컷 분리',
+          result: '‘골프는 어렵다 → 재밌다’로 이어진 채널 톤 전환 · 신규 시청자 접점 및 댓글·공유 반응 활성화',
           mediaItems: [
-            { src: 'assets/yt-thumb-skills.jpg', title: '스킬스 챌린지 (3클럽)', url: 'https://www.youtube.com/watch?v=nDAOXAmqZ6o', aspect: '16 / 9' },
-            { src: 'assets/yt_ent_ai.jpg', title: '박은신&함정우 · AI와 대화하기', aspect: '16 / 9' },
-            { src: 'assets/yt_ent_vacation.jpg', title: 'KPGA 슬기로운 방학생활', aspect: '16 / 9' }
+            { src: 'assets/yt_ent_ai.jpg', title: '박은신&함정우 · AI와 대화하기', ytId: '-ynNVGApB6s', url: 'https://youtu.be/-ynNVGApB6s', aspect: '16 / 9' },
+            { src: 'assets/yt_ent_vacation.jpg', title: 'KPGA 슬기로운 방학생활', ytId: '2WN2pKK6UFo', url: 'https://youtu.be/2WN2pKK6UFo', aspect: '16 / 9' },
+            { src: 'assets/yt_ent_behind.jpg', title: '제네시스 대상 시상식 비하인드', ytId: 'Qc9-_Hzx7N4', url: 'https://youtu.be/Qc9-_Hzx7N4', aspect: '16 / 9' },
+            { src: 'assets/yt-thumb-skills.jpg', title: '스킬스 챌린지 (3클럽)', ytId: 'nDAOXAmqZ6o', url: 'https://www.youtube.com/watch?v=nDAOXAmqZ6o', aspect: '16 / 9' }
           ],
-          mediaCols: 3
+          mediaCols: 2
         }
       ]
     }
@@ -699,7 +698,7 @@
       if (shortDt) tagsHtml += '<span class="fql-tag fql-tag--soft">' + shortDt + '</span>';
       if (node.kind && node.kind !== '폴더') tagsHtml += '<span class="fql-tag fql-tag--soft">' + node.kind + '</span>';
       if (node.tag) tagsHtml += '<span class="fql-tag">' + node.tag + '</span>';
-      if (node.url) tagsHtml += '<a class="fql-tag-btn" href="' + node.url + '" target="_blank" rel="noopener noreferrer">' + (node.urlLabel || '원문보기 ↗') + '</a>';
+      if (node.url) tagsHtml += '<button class="fql-tag-btn" type="button" data-embed-url="' + node.url + '" data-embed-title="' + displayName.replace(/"/g, '&quot;') + '">' + (node.urlLabel || '원문보기') + '</button>';
       if (node.reader) tagsHtml += '<button class="fql-tag-btn" type="button" data-reader="' + node.reader + '">' + (node.readerLabel || '원문보기') + '</button>';
       if (node.extraReader) tagsHtml += '<button class="fql-tag-btn" type="button" data-reader="' + node.extraReader + '">' + (node.extraReaderLabel || '추가 보기') + '</button>';
       if (node.openWin) tagsHtml += '<button class="fql-tag-btn" type="button" data-fql-win="' + node.openWin + '">창 열기</button>';
@@ -724,21 +723,19 @@
 
     var mediaHtml = '';
     if (node.isDmOverview && node.sliders) {
-      var igSvg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>';
-      var ytSvg = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>';
+      var igSvg = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d62976" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>';
+      var ytSvg = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e62117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>';
       var rowsHtml = (node.rows || []).map(function (r) {
         return '<div class="fql-ev-row"><strong>' + r.label + '</strong><span>' + r.text + '</span></div>';
       }).join('');
       ql.innerHTML =
         '<div class="fql-card fql-dm-overview">' +
-          '<h4 class="dm-overview-title">KPGA 공식 SNS 채널 운영</h4>' +
+          '<div class="dm-title-row"><h4 class="dm-overview-title">KPGA 공식 SNS 채널 운영</h4><span class="dm-title-icons">' + igSvg + ytSvg + '</span></div>' +
           '<div class="fql-ev-grid">' + rowsHtml + '</div>' +
           '<div class="ba-hint">※ 가운데 선을 좌우로 움직여 Before / After를 비교해 보세요.</div>' +
           '<div class="ba-grid">' +
             node.sliders.map(function (s, idx) {
-              var iconSvg = s.variant === 'ig' ? igSvg : ytSvg;
               return '<div class="ba-card ba-card--' + s.variant + '">' +
-                '<div class="ba-card-head"><span class="dm-logo dm-logo--' + s.variant + '">' + iconSvg + ' ' + s.label + '</span></div>' +
                 '<div class="ba-wrap" data-ba-idx="' + idx + '" style="aspect-ratio:' + s.ratio + ';">' +
                   '<img class="ba-img ba-after" src="' + s.after + '" alt="' + s.label + ' After" draggable="false">' +
                   '<img class="ba-img ba-before" src="' + s.before + '" alt="' + s.label + ' Before" draggable="false">' +
@@ -759,11 +756,30 @@
       });
       return;
     }
+
+    if (node.isEsgCustom) {
+      ql.innerHTML =
+        '<div class="fql-card fql-esg-custom">' +
+          '<h4 class="fql-esg-title">' + displayName + '</h4>' +
+          tagsHtml +
+          bodyHtml +
+          '<div class="fql-esg-clip">' +
+            '<img class="fql-press-img" src="' + node.pressImg + '" alt="메트로신문 ESG 기사">' +
+            '<div class="fql-esg-btn-row"><a class="fql-press-link" href="' + node.articleUrl + '" target="_blank" rel="noopener noreferrer">' + (node.articleLabel || '기사 보기 ↗') + '</a></div>' +
+          '</div>' +
+        '</div>';
+      return;
+    }
+
     if (node.mediaItems && node.mediaItems.length) {
       mediaHtml = '<div class="fql-media-grid fql-media-grid--' + (node.mediaCols || 3) + '">' +
         node.mediaItems.map(function (m) {
-          var inner = '<div class="fql-media-frame" style="aspect-ratio:' + (m.aspect || '16 / 9') + ';"><img src="' + m.src + '" alt="' + m.title + '"></div>' +
-            '<span class="fql-media-cap">' + m.title + (m.url ? ' ↗' : '') + '</span>';
+          var playOverlay = m.ytId ? '<span class="fql-play-badge" aria-hidden="true">▶</span>' : '';
+          var inner = '<div class="fql-media-frame" style="aspect-ratio:' + (m.aspect || '16 / 9') + ';"><img src="' + m.src + '" alt="' + m.title + '">' + playOverlay + '</div>' +
+            '<span class="fql-media-cap">' + m.title + (m.ytId ? ' ▶' : (m.url ? ' ↗' : '')) + '</span>';
+          if (m.ytId) {
+            return '<button class="fql-media-card fql-media-btn" type="button" data-yt-id="' + m.ytId + '" data-yt-title="' + m.title.replace(/"/g, '&quot;') + '">' + inner + '</button>';
+          }
           if (m.url) {
             return '<a class="fql-media-card" href="' + m.url + '" target="_blank" rel="noopener noreferrer">' + inner + '</a>';
           }
@@ -786,9 +802,16 @@
 
     var videoHtml = '';
     if (node.video) {
+      var posterAttr = node.videoPoster ? ' poster="' + node.videoPoster + '"' : '';
       videoHtml = '<div class="fql-video-wrap">' +
         '<span class="fql-press-label">' + (node.videoLabel || '현장 영상') + '</span>' +
-        '<video class="fql-video" src="' + node.video + '" controls playsinline preload="metadata" onerror="this.closest(\'.fql-video-wrap\').style.display=\'none\'"></video>' +
+        '<video class="fql-video" src="' + node.video + '"' + posterAttr + ' controls playsinline preload="metadata" onerror="this.closest(\'.fql-video-wrap\').style.display=\'none\'"></video>' +
+      '</div>';
+    }
+    if (node.ytEmbed) {
+      videoHtml += '<div class="fql-video-wrap">' +
+        '<span class="fql-press-label">' + (node.ytEmbed.label || '방송 보도 영상') + '</span>' +
+        '<div class="fql-yt-inline"><iframe src="https://www.youtube.com/embed/' + node.ytEmbed.id + '?rel=0" title="' + node.ytEmbed.title + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>' +
       '</div>';
     }
 
@@ -802,12 +825,19 @@
     }
 
     var pressHtml = '';
-    if (node.pressImg || node.articleUrl) {
+    if (node.pressImg || node.articleUrl || (node.articleLinks && node.articleLinks.length)) {
       pressHtml = '<div class="fql-press">';
       pressHtml += '<div class="fql-press-head"><span class="fql-press-label">' + (node.pressLabel || '언론 노출') + '</span>';
-      if (node.articleUrl) pressHtml += '<a class="fql-press-link" href="' + node.articleUrl + '" target="_blank" rel="noopener noreferrer">' + (node.articleLabel || '주요 기사 보기 ↗') + '</a>';
+      if (node.articleLinks && node.articleLinks.length) {
+        pressHtml += '<div class="fql-press-links">' + node.articleLinks.map(function (l) {
+          return '<a class="fql-press-link" href="' + l.url + '" target="_blank" rel="noopener noreferrer">' + l.label + '</a>';
+        }).join('') + '</div>';
+      } else if (node.articleUrl) {
+        pressHtml += '<a class="fql-press-link" href="' + node.articleUrl + '" target="_blank" rel="noopener noreferrer">' + (node.articleLabel || '주요 기사 보기 ↗') + '</a>';
+      }
       pressHtml += '</div>';
       if (node.pressImg) pressHtml += '<img class="fql-press-img" src="' + node.pressImg + '" alt="' + (node.pressLabel || '언론 노출') + '">';
+      if (node.pressImgExtra) pressHtml += '<img class="fql-press-img fql-press-img--extra" src="' + node.pressImgExtra + '" alt="지면 보도 캡처">';
       pressHtml += '</div>';
     }
 
@@ -1434,7 +1464,7 @@
     goIosHome();
   }
 
-  /* ---------- In-App Article Reader Window ---------- */
+  /* ---------- In-App Article Reader / Live Embed / YouTube Player Window ---------- */
   var READER_ITEMS = {
     hk_esg_pitch: {
       source: '기획자료 원문 · 메트로신문',
@@ -1443,25 +1473,7 @@
       href: 'https://m.metroseoul.co.kr/article/20261214500020',
       headline: '한국타이어앤테크놀로지, 기술 혁신을 지속가능한 가치로 잇다',
       summary: '2025/26 ESG 보고서·금산공장 자가소비형 태양광(5MW)·순환경제 ‘E.서클’·타이어보이·글로벌 CSR까지 한 편의 기획 기사로 구조화한 원문입니다. (아래는 실제 발행된 메트로신문 기사 화면)',
-      img: 'assets/press_hk_esg_metro.png'
-    },
-    barager_joongang: {
-      source: '중앙일보',
-      date: '2026.08.12',
-      url: 'joongang.co.kr/article/25452722',
-      href: 'https://www.joongang.co.kr/article/25452722',
-      headline: '[포토타임] 취하지 않는 맥주에 ‘안전’ 담았다…한국타이어 ‘B라거 제로’ 출시',
-      summary: '외부 페이지로 이동하지 않고 실제 기사 캡처를 포트폴리오 창 안에서 바로 보여 드립니다.',
-      img: 'assets/cap_joongang_barager.jpg'
-    },
-    barager_etoday: {
-      source: '이투데이',
-      date: '2026.08.12',
-      url: 'etoday.co.kr/news/view/2613726',
-      href: 'https://www.etoday.co.kr/news/view/2613726',
-      headline: "한국타이어 0.00% 무알콜맥주 'B라거 제로' 출시 [포토]",
-      summary: '외부 페이지로 이동하지 않고 실제 기사 캡처를 포트폴리오 창 안에서 바로 보여 드립니다.',
-      img: 'assets/cap_etoday_barager.jpg'
+      img: 'assets/press_hk_esg_metro.jpg'
     },
     barager_news: {
       source: '한국타이어 공식',
@@ -1473,10 +1485,10 @@
       img: 'assets/barager-news.jpg'
     },
     barager_print: {
-      source: '지면 보도 3사',
+      source: '지면 보도 4건',
       date: '2026.08.13',
       url: '결과보고서 지면 커버리지 · 세계일보 · 전자신문 · 경향신문',
-      href: 'https://www.joongang.co.kr/article/25452722',
+      href: 'https://n.news.naver.com/mnews/article/025/0003543883?sid=101',
       headline: '세계일보 16면 · 전자신문 10면 · 경향신문 19면 동시 지면 게재',
       summary: '사진부 17개사 참석 포토세션 결과물입니다. (결과보고서 기준 총 108건 — 지면 4건 · 온라인 104건)',
       img: 'assets/blager_print_clips.jpg'
@@ -1485,17 +1497,44 @@
       source: '포털 뉴스 검색',
       date: '2026.08.12',
       url: 'search.naver.com · 한국타이어 B라거 제로',
-      href: 'https://www.etoday.co.kr/news/view/2613726',
+      href: 'https://n.news.naver.com/mnews/article/009/0005719969?sid=103',
       headline: '포털 산업·사진·유통 섹션 커버리지 확산 화면',
       summary: '취재요청문(사진부) + 공식 보도자료(산업부) + 협업사 보도자료(유통부) 3트랙 동시 배포 결과입니다.',
       img: 'assets/barager-coverage.jpg'
     }
   };
+
+  function openReaderEmbed(url, label, extHref) {
+    $('#readerStatic').hidden = true;
+    $('#readerEmbedWrap').hidden = false;
+    $('#readerUrl').textContent = label || url;
+    $('#readerExtLink').setAttribute('href', extHref || url);
+    $('#readerIframe').setAttribute('src', url);
+    openWin('reader', true);
+  }
+
   document.addEventListener('click', function (e) {
+    var embedBtn = e.target.closest('[data-embed-url]');
+    if (embedBtn) {
+      var eu = embedBtn.getAttribute('data-embed-url');
+      var et = embedBtn.getAttribute('data-embed-title') || eu;
+      openReaderEmbed(eu, et, eu);
+      return;
+    }
+    var ytBtn = e.target.closest('[data-yt-id]');
+    if (ytBtn) {
+      var yid = ytBtn.getAttribute('data-yt-id');
+      var ytitle = ytBtn.getAttribute('data-yt-title') || 'YouTube 영상';
+      openReaderEmbed('https://www.youtube.com/embed/' + yid + '?autoplay=1&rel=0', ytitle, 'https://youtu.be/' + yid);
+      return;
+    }
     var btn = e.target.closest('[data-reader]');
     if (!btn) return;
     var item = READER_ITEMS[btn.getAttribute('data-reader')];
     if (!item) return;
+    $('#readerIframe').setAttribute('src', 'about:blank');
+    $('#readerEmbedWrap').hidden = true;
+    $('#readerStatic').hidden = false;
     $('#readerSource').textContent = item.source;
     $('#readerDate').textContent = item.date;
     $('#readerUrl').textContent = item.url;
@@ -1506,11 +1545,20 @@
     openWin('reader', true);
   });
 
-  /* ---------- Initial Boot (v9.0 Desktop Sticky Note First) ---------- */
+  // Stop iframe audio when closing reader window
+  document.addEventListener('click', function (e) {
+    var closeBtn = e.target.closest('#win-reader [data-win-act="close"]');
+    if (closeBtn) {
+      var ifr = $('#readerIframe');
+      if (ifr) ifr.setAttribute('src', 'about:blank');
+    }
+  });
+
+  /* ---------- Initial Boot (v11.0 Desktop Sticky Note + Profile & Contact First) ---------- */
   renderFinder();
   renderPhotos();
   renderNotes('note1');
-  showSafari('making', null, false);
+  showSafari('contact', null, false);
   closeWin('finder');
   closeWin('photos');
   closeWin('preview');

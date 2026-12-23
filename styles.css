@@ -3897,37 +3897,68 @@ a.fql-media-card:hover .fql-media-frame { border-color: var(--accent, #2f6b55); 
   word-break: keep-all;
 }
 
-/* Q&A Accordion Window — Authentic iPhone / macOS Apple Notes Style (v11.0) */
+/* Q&A Window — Authentic iPhone Notes App Look (v11.1) */
 .qa-win-body {
-  padding: 20px 22px;
-  background: #fdfbf3;
-  background-image: linear-gradient(to bottom, transparent 31px, rgba(212, 198, 150, 0.22) 32px);
-  background-size: 100% 32px;
-  color: #2b271c;
+  padding: 0;
+  background: #ffffff;
+  color: #1c1c1e;
 }
-.qa-wrap { display: flex; flex-direction: column; gap: 12px; }
-.qa-head {
+.ios-notes-sheet {
+  min-height: 100%;
+  padding: 12px 22px 22px;
+  background: #ffffff;
   display: flex;
-  align-items: baseline;
-  gap: 8px;
-  padding-bottom: 10px;
-  border-bottom: 2px solid #f4c430;
+  flex-direction: column;
 }
-.qa-head h3 { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: #1c1912; }
-.qa-head span { font-size: 12px; color: #a17c00; font-weight: 700; }
-.qa-list { display: flex; flex-direction: column; gap: 0; border-top: 0.5px solid rgba(180, 160, 95, 0.35); }
-.qa-item {
-  border: none;
-  border-bottom: 0.5px solid rgba(180, 160, 95, 0.38);
-  border-radius: 0;
+.ios-notes-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 0 12px;
+  margin-bottom: 10px;
+  border-bottom: 0.5px solid #e5e5ea;
+}
+.ios-notes-back {
+  font-size: 15px;
+  font-weight: 600;
+  color: #d9a000;
+  letter-spacing: -0.01em;
+}
+.ios-notes-date {
+  font-size: 12px;
+  font-weight: 500;
+  color: #8e8e93;
+}
+.ios-notes-done {
+  appearance: none;
+  border: 0;
   background: transparent;
-  overflow: hidden;
-}
-.qa-item summary {
-  padding: 13px 6px;
-  font-size: 13.8px;
+  padding: 4px 6px;
+  font-size: 14.5px;
   font-weight: 700;
-  color: #1f1b13;
+  color: #d9a000;
+  cursor: pointer;
+}
+.ios-notes-done:hover { opacity: 0.72; }
+.ios-notes-title {
+  margin: 4px 0 14px;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #1c1c1e;
+}
+.ios-notes-list { display: flex; flex-direction: column; gap: 0; border-top: 0.5px solid #ececef; }
+.ios-notes-item {
+  border: none;
+  border-bottom: 0.5px solid #ececef;
+  border-radius: 0;
+  background: #ffffff;
+}
+.ios-notes-item summary {
+  padding: 14px 2px;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #1c1c1e;
   cursor: pointer;
   list-style: none;
   display: flex;
@@ -3935,29 +3966,142 @@ a.fql-media-card:hover .fql-media-frame { border-color: var(--accent, #2f6b55); 
   align-items: center;
   gap: 8px;
 }
-.qa-item summary::-webkit-details-marker { display: none; }
-.qa-item summary::after { content: '›'; color: #c49600; font-size: 17px; font-weight: 600; transition: transform .18s; }
-.qa-item[open] summary::after { transform: rotate(90deg); }
-.qa-answer {
-  padding: 0 8px 14px;
-  font-size: 13px;
-  line-height: 1.68;
-  color: #3f392a;
+.ios-notes-item summary::-webkit-details-marker { display: none; }
+.ios-notes-item summary::after { content: '›'; color: #d9a000; font-size: 19px; font-weight: 500; transition: transform .18s; }
+.ios-notes-item[open] summary::after { transform: rotate(90deg); }
+.ios-notes-item .qa-answer {
+  padding: 0 4px 15px;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: #3a3a3c;
 }
-.qa-cta {
-  margin-top: 10px;
-  padding: 11px 14px;
-  border-radius: 10px;
-  background: rgba(255, 212, 59, 0.16);
-  border: 0.5px solid rgba(217, 164, 0, 0.38);
+.ios-notes-cta {
+  margin-top: auto;
+  padding: 13px 16px;
+  border-radius: 12px;
+  background: #fff9e6;
+  border: 0.5px solid #f2d98d;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  font-size: 12.5px;
-  font-weight: 700;
-  color: #3d330f;
+  font-size: 13px;
+  font-weight: 600;
+  color: #3c3214;
 }
+
+/* Before / After labels cleanly BELOW slider images (v11.1) */
+.ba-foot-labels {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 6px 2px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.ba-foot-b { color: var(--text-tertiary); }
+.ba-foot-a { color: var(--accent-ink, #2f6b55); }
+
+/* Scaled web iframe for kpga.co.kr / newsrooms (v11.1) */
+.reader-embed-wrap.is-scaled-web iframe {
+  width: 128.2%;
+  height: 128.2%;
+  min-height: 590px;
+  transform: scale(0.78);
+  transform-origin: 0 0;
+}
+
+/* In-place Short video iframe */
+.fql-inline-short-ifr { width: 100%; height: 100%; border: 0; display: block; background: #000; }
+
+/* Press link styled as button for iframe articles */
+.fql-press-link--btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Menu danger item */
+.mac-menu-item--danger { color: #d93025 !important; font-weight: 600; }
+
+/* Mini Contact Popover Modal (v11.1) */
+.mini-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 20, 28, 0.36);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 900;
+}
+.mini-modal-backdrop[hidden] { display: none; }
+.mini-modal-card {
+  width: min(420px, calc(100vw - 32px));
+  background: var(--bg-surface, #fff);
+  border-radius: 16px;
+  padding: 18px 20px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+  border: 0.5px solid var(--border-subtle);
+}
+.mini-modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+.mini-modal-head strong { font-size: 15.5px; color: var(--text-primary); }
+.mini-modal-close {
+  appearance: none;
+  border: 0;
+  background: rgba(0, 0, 0, 0.06);
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  cursor: pointer;
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+.mini-modal-rows { display: flex; flex-direction: column; gap: 10px; }
+.mini-modal-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 13px;
+  border-radius: 12px;
+  background: var(--bg-card, #f7f8fa);
+  border: 0.5px solid var(--border-subtle);
+}
+.mini-modal-row small { display: block; font-size: 10px; font-weight: 800; color: var(--text-tertiary); letter-spacing: 0.04em; }
+.mini-modal-row strong { font-size: 14px; color: var(--text-primary); }
+
+/* Shutdown Overlay (v11.1) */
+.shutdown-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(12, 18, 26, 0.88);
+  backdrop-filter: blur(18px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+.shutdown-overlay[hidden] { display: none; }
+.shutdown-card {
+  text-align: center;
+  color: #fff;
+  padding: 28px 32px;
+  max-width: 380px;
+}
+.shutdown-emoji { font-size: 42px; margin: 0 0 10px; }
+.shutdown-card h3 { margin: 0 0 8px; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
+.shutdown-card p { margin: 0 0 20px; font-size: 14px; line-height: 1.6; color: rgba(255, 255, 255, 0.78); }
+.shutdown-btns { display: flex; justify-content: center; gap: 10px; }
 
 /* Safari Profile & Contact — v11.0 sleek bottom contact strip */
 .pc-contact-bar {

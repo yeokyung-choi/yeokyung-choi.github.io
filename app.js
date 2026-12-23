@@ -477,7 +477,7 @@
               id: 'doc-hkb-3', type: 'doc', name: '[브랜드콜라보] 롯데웰푸드 협업 ‘졸음번쩍 껌’ 콜라보 제품 출시', date: '2026.07.28', shortDate: '26.07', kind: '보도자료', tag: '브랜드콜라보',
               img: 'assets/hk_lotte_gum.jpg',
               pressImg: 'assets/press_hk_lotte_gum.jpg', pressLabel: '언론 노출',
-              articleUrl: 'https://www.gpkorea.com/news/articleView.html?idxno=145136', articleLabel: '주요 기사 보기 ↗',
+              articleUrl: 'https://www.gpkorea.com/news/articleView.html?idxno=145136', articleEmbed: true, articleLabel: '주요 기사 보기',
               point: '이종산업 협업 기획 의도와 함께 휴가철 안전운전 캠페인 메시지 강화.',
               url: 'https://www.hankooktire.com/kr/ko/company/media-list/media-detail.633646.html', urlLabel: '원문보기'
             },
@@ -557,7 +557,7 @@
           concept: '타이어 브랜드와 무알콜 맥주(0.00%)를 ‘안전운전’ 메시지로 연결한 이색 협업 포토콜',
           role: '컨셉·동선 기획, 사진부 취재요청문·협업사 보도자료 작성 및 배포, 현장 미디어 응대',
           result: '사진부 17개사 참석 · 총 108건 보도<br>(지면 4 · 온라인 104 / 사진부 59 · 산업부 39 · 유통 10)',
-          ytEmbed: { id: 'vNyaPzVZqg4', title: '[MBN 뉴스7] 맥주 만든 타이어 회사…B라거 제로 보도', label: 'MBN 뉴스7 방송 보도 (2:04)' },
+          ytEmbed: { id: 'vNyaPzVZqg4', title: '[MBN 뉴스7] 맥주 만든 타이어 회사…B라거 제로 보도', label: '방송 뉴스 · MBN 뉴스7 (2:04)' },
           pressImg: 'assets/press_ev_barager_naver.jpg',
           pressImgExtra: 'assets/blager_print_clips.jpg',
           pressLabel: '언론 노출 · 지면 보도',
@@ -573,7 +573,7 @@
           concept: '서울 한국프레스센터에서 대한민국 1호 프로골퍼 故 연덕춘 고문의 1941년 일본오픈 기록 정정 및 복원 트로피를 공개한 역사 복원 행사',
           role: '행사 운영·사회자 시나리오 작성, 언론 초청 및 취재 지원, 방송·지면 보도 확산 연계',
           result: 'KBS · SBS · MBN 등 주요 방송과 함께 다수 주요 매체 보도',
-          video: 'assets/ev_yeon_news.mp4', videoPoster: 'assets/poster_yeon_news.jpg', videoLabel: '방송 뉴스 클립 (48초 · 음성 포함)',
+          video: 'assets/ev_yeon_news.mp4', videoPoster: 'assets/poster_yeon_news.jpg', videoLabel: '방송 뉴스 · 48초 (음성 포함)',
           pressImg: 'assets/press_ev_yeon_naver.jpg', pressLabel: '언론 노출',
           articleUrl: 'https://n.news.naver.com/mnews/article/016/0002513153?sid=104', articleLabel: '주요 기사 보기 ↗'
         },
@@ -631,9 +631,9 @@
           role: '이슈 컷 선정, 숏폼 제목·자막 기획 및 업로드, 시즌 결산 보도자료 연계',
           result: '숏폼 영상 SNS 100만 조회 기록 · 보도자료 배포를 통한 주요 매체 노출',
           mediaItems: [
-            { src: 'assets/yt-thumb-1m-vertical.jpg', title: '이태훈 · 그림 같은 어프로치', ytId: 'KNZN_p-Iaqw', url: 'https://www.youtube.com/shorts/KNZN_p-Iaqw', aspect: '9 / 16' },
-            { src: 'assets/yt_short_anbyeonghun.jpg', title: '안병훈 · 감동적인 우승 순간', ytId: 'u05V-ybJwKs', url: 'https://www.youtube.com/shorts/u05V-ybJwKs', aspect: '9 / 16' },
-            { src: 'assets/yt_short_3.jpg', title: '김재호 · 아버지와 함께 만든 버디', ytId: 'OpzQzDo4an8', url: 'https://www.youtube.com/shorts/OpzQzDo4an8', aspect: '9 / 16' }
+            { src: 'assets/yt-thumb-1m-vertical.jpg', title: '이태훈 · 그림 같은 어프로치', ytId: 'KNZN_p-Iaqw', inlinePlay: true, url: 'https://www.youtube.com/shorts/KNZN_p-Iaqw', aspect: '9 / 16' },
+            { src: 'assets/yt_short_anbyeonghun.jpg', title: '안병훈 · 감동적인 우승 순간', ytId: 'u05V-ybJwKs', inlinePlay: true, url: 'https://www.youtube.com/shorts/u05V-ybJwKs', aspect: '9 / 16' },
+            { src: 'assets/yt_short_3.jpg', title: '김재호 · 아버지와 함께 만든 버디', ytId: 'OpzQzDo4an8', inlinePlay: true, url: 'https://www.youtube.com/shorts/OpzQzDo4an8', aspect: '9 / 16' }
           ],
           mediaCols: 3,
           pressImg: 'assets/press_dm_shorts_naver.jpg', pressLabel: '언론 노출',
@@ -739,11 +739,10 @@
                 '<div class="ba-wrap" data-ba-idx="' + idx + '" style="aspect-ratio:' + s.ratio + ';">' +
                   '<img class="ba-img ba-after" src="' + s.after + '" alt="' + s.label + ' After" draggable="false">' +
                   '<img class="ba-img ba-before" src="' + s.before + '" alt="' + s.label + ' Before" draggable="false">' +
-                  '<span class="ba-badge ba-badge--b">Before</span>' +
-                  '<span class="ba-badge ba-badge--a">After</span>' +
                   '<div class="ba-line"><span class="ba-knob">◀ ▶</span></div>' +
                   '<input class="ba-range" type="range" min="0" max="100" value="10" aria-label="' + s.label + ' Before After 비교">' +
                 '</div>' +
+                '<div class="ba-foot-labels"><span class="ba-foot-b">Before</span><span class="ba-foot-a">After</span></div>' +
               '</div>';
             }).join('') +
           '</div>' +
@@ -777,6 +776,9 @@
           var playOverlay = m.ytId ? '<span class="fql-play-badge" aria-hidden="true">▶</span>' : '';
           var inner = '<div class="fql-media-frame" style="aspect-ratio:' + (m.aspect || '16 / 9') + ';"><img src="' + m.src + '" alt="' + m.title + '">' + playOverlay + '</div>' +
             '<span class="fql-media-cap">' + m.title + (m.ytId ? ' ▶' : (m.url ? ' ↗' : '')) + '</span>';
+          if (m.ytId && m.inlinePlay) {
+            return '<button class="fql-media-card fql-media-btn" type="button" data-yt-inline="' + m.ytId + '" data-yt-title="' + m.title.replace(/"/g, '&quot;') + '">' + inner + '</button>';
+          }
           if (m.ytId) {
             return '<button class="fql-media-card fql-media-btn" type="button" data-yt-id="' + m.ytId + '" data-yt-title="' + m.title.replace(/"/g, '&quot;') + '">' + inner + '</button>';
           }
@@ -832,6 +834,8 @@
         pressHtml += '<div class="fql-press-links">' + node.articleLinks.map(function (l) {
           return '<a class="fql-press-link" href="' + l.url + '" target="_blank" rel="noopener noreferrer">' + l.label + '</a>';
         }).join('') + '</div>';
+      } else if (node.articleUrl && node.articleEmbed) {
+        pressHtml += '<button class="fql-press-link fql-press-link--btn" type="button" data-embed-url="' + node.articleUrl + '" data-embed-title="' + displayName.replace(/"/g, '&quot;') + '">' + (node.articleLabel || '주요 기사 보기') + '</button>';
       } else if (node.articleUrl) {
         pressHtml += '<a class="fql-press-link" href="' + node.articleUrl + '" target="_blank" rel="noopener noreferrer">' + (node.articleLabel || '주요 기사 보기 ↗') + '</a>';
       }
@@ -841,11 +845,22 @@
       pressHtml += '</div>';
     }
 
+    if (node.isDmFormat) {
+      ql.innerHTML =
+        '<div class="fql-card">' +
+          '<h4 class="dm-overview-title">' + displayName + '</h4>' +
+          mediaHtml +
+          bodyHtml +
+          pressHtml +
+        '</div>';
+      return;
+    }
+
     ql.innerHTML =
       '<div class="fql-card">' +
         mediaHtml +
         tagsHtml +
-        (node.isEvent && !node.isDmFormat ? '' : '<h4' + (node.isDmFormat ? ' class="dm-overview-title"' : '') + '>' + displayName + '</h4>') +
+        (node.isEvent ? '' : '<h4>' + displayName + '</h4>') +
         copyHtml +
         (isCompany ? '<div class="fql-meta">' + node.team + ' · ' + node.date + '</div>' : '') +
         bodyHtml +
@@ -1076,19 +1091,24 @@
     var body = $('#qaAccordionBody');
     if (!body) return;
     body.innerHTML =
-      '<div class="qa-wrap">' +
-        '<div class="qa-head"><h3>💬 Q&amp;A</h3><span>자주 묻는 질문</span></div>' +
-        '<div class="qa-list">' +
+      '<div class="ios-notes-sheet">' +
+        '<div class="ios-notes-topbar">' +
+          '<span class="ios-notes-back">‹ 메모</span>' +
+          '<span class="ios-notes-date">자주 묻는 질문 · Q&amp;A</span>' +
+          '<button class="ios-notes-done" type="button" data-open-contact-pop="1">연락하기</button>' +
+        '</div>' +
+        '<h3 class="ios-notes-title">최여경 Q&amp;A</h3>' +
+        '<div class="qa-list ios-notes-list">' +
           QA_ITEMS.map(function (item, idx) {
-            return '<details class="qa-item"' + (idx === 0 ? ' open' : '') + '>' +
+            return '<details class="qa-item ios-notes-item"' + (idx === 0 ? ' open' : '') + '>' +
               '<summary>' + item.q + '</summary>' +
               '<div class="qa-answer">' + item.a + '</div>' +
             '</details>';
           }).join('') +
         '</div>' +
-        '<div class="qa-cta">' +
+        '<div class="qa-cta ios-notes-cta">' +
           '<span>더 궁금하신 점이 있으신가요?</span>' +
-          '<button class="mac-btn mac-btn--primary mac-btn--sm" type="button" data-di-target="safari:contact">연락하기 →</button>' +
+          '<button class="mac-btn mac-btn--primary mac-btn--sm" type="button" data-open-contact-pop="1">연락하기 →</button>' +
         '</div>' +
       '</div>';
   }
@@ -1504,9 +1524,10 @@
     }
   };
 
-  function openReaderEmbed(url, label, extHref) {
+  function openReaderEmbed(url, label, extHref, isWeb) {
     $('#readerStatic').hidden = true;
     $('#readerEmbedWrap').hidden = false;
+    $('#readerEmbedWrap').classList.toggle('is-scaled-web', !!isWeb);
     $('#readerUrl').textContent = label || url;
     $('#readerExtLink').setAttribute('href', extHref || url);
     $('#readerIframe').setAttribute('src', url);
@@ -1514,18 +1535,51 @@
   }
 
   document.addEventListener('click', function (e) {
+    var inlineYt = e.target.closest('[data-yt-inline]');
+    if (inlineYt) {
+      var sid = inlineYt.getAttribute('data-yt-inline');
+      var frame = inlineYt.querySelector('.fql-media-frame');
+      if (frame && !frame.querySelector('iframe')) {
+        frame.innerHTML = '<iframe class="fql-inline-short-ifr" src="https://www.youtube.com/embed/' + sid + '?autoplay=1&rel=0&playsinline=1" title="' + (inlineYt.getAttribute('data-yt-title') || 'Shorts') + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+      }
+      return;
+    }
+    var popOpen = e.target.closest('[data-open-contact-pop], #qaContactPopTrigger');
+    if (popOpen) {
+      var pop = $('#contactPopover');
+      if (pop) pop.hidden = false;
+      $$('.mac-menu').forEach(function (m) { m.hidden = true; });
+      return;
+    }
+    if (e.target.closest('#closeContactPop') || e.target.id === 'contactPopover') {
+      var pop2 = $('#contactPopover');
+      if (pop2) pop2.hidden = true;
+      return;
+    }
+    if (e.target.closest('#quitPortfolioBtn')) {
+      $$('.mac-menu').forEach(function (m) { m.hidden = true; });
+      var ov = $('#shutdownOverlay');
+      if (ov) ov.hidden = false;
+      try { window.close(); } catch (err) {}
+      return;
+    }
+    if (e.target.closest('#reopenPortfolioBtn')) {
+      var ov2 = $('#shutdownOverlay');
+      if (ov2) ov2.hidden = true;
+      return;
+    }
     var embedBtn = e.target.closest('[data-embed-url]');
     if (embedBtn) {
       var eu = embedBtn.getAttribute('data-embed-url');
       var et = embedBtn.getAttribute('data-embed-title') || eu;
-      openReaderEmbed(eu, et, eu);
+      openReaderEmbed(eu, et, eu, true);
       return;
     }
     var ytBtn = e.target.closest('[data-yt-id]');
     if (ytBtn) {
       var yid = ytBtn.getAttribute('data-yt-id');
       var ytitle = ytBtn.getAttribute('data-yt-title') || 'YouTube 영상';
-      openReaderEmbed('https://www.youtube.com/embed/' + yid + '?autoplay=1&rel=0', ytitle, 'https://youtu.be/' + yid);
+      openReaderEmbed('https://www.youtube.com/embed/' + yid + '?autoplay=1&rel=0', ytitle, 'https://youtu.be/' + yid, false);
       return;
     }
     var btn = e.target.closest('[data-reader]');

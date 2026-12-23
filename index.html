@@ -101,37 +101,38 @@
     </div>
   </header>
 
-  <!-- Dropdown Menus -->
+  <!-- Dropdown Menus (v11.1: clean — no legacy PDF/Photos/Insights) -->
   <div class="mac-menu" id="menuYK" hidden>
-    <button class="mac-menu-item" type="button" data-action="safari:about">이 포트폴리오에 관하여</button>
+    <button class="mac-menu-item" type="button" data-action="safari:contact">이 포트폴리오에 관하여</button>
     <div class="mac-menu-sep"></div>
     <button class="mac-menu-item" type="button" data-action="win:settings">시스템 설정… <span class="mac-menu-kbd">배경화면</span></button>
-    <button class="mac-menu-item" type="button" data-action="win:preview">경력기술서.pdf 열기</button>
     <div class="mac-menu-sep"></div>
-    <button class="mac-menu-item" type="button" data-action="safari:contact">연락하기</button>
+    <button class="mac-menu-item" type="button" id="qaContactPopTrigger">연락하기</button>
+    <div class="mac-menu-sep"></div>
+    <button class="mac-menu-item mac-menu-item--danger" type="button" id="quitPortfolioBtn">종료하기</button>
   </div>
   <div class="mac-menu" id="menuFile" hidden>
-    <button class="mac-menu-item" type="button" data-action="safari:about">Safari · 소개</button>
-    <button class="mac-menu-item" type="button" data-action="win:finder">Finder · 폴더 열기</button>
-    <button class="mac-menu-item" type="button" data-action="win:photos">사진 · 현장 아카이브</button>
-    <button class="mac-menu-item" type="button" data-action="win:notes">메모 · 인사이트</button>
+    <button class="mac-menu-item" type="button" data-action="win:finder">Finder · 작업물 열기</button>
+    <button class="mac-menu-item" type="button" data-action="safari:contact">Safari · Profile &amp; Contact</button>
+    <button class="mac-menu-item" type="button" data-action="win:sticky">스티커 메모</button>
+    <button class="mac-menu-item" type="button" data-action="win:notes">Q&amp;A · 자주 묻는 질문</button>
   </div>
   <div class="mac-menu" id="menuView" hidden>
-    <button class="mac-menu-item" type="button" data-set-wall="sequoia">배경 · Sequoia Dawn</button>
+    <button class="mac-menu-item" type="button" data-set-wall="sequoia">배경 · Deep Teal (기본)</button>
     <button class="mac-menu-item" type="button" data-set-wall="sage">배경 · Sage Mist</button>
     <button class="mac-menu-item" type="button" data-set-wall="dusk">배경 · Warm Dusk</button>
     <button class="mac-menu-item" type="button" data-set-wall="sand">배경 · Minimal Sand</button>
   </div>
   <div class="mac-menu" id="menuHelp" hidden>
-    <button class="mac-menu-item" type="button" data-action="safari:career">경력 · 학력 · 자격</button>
-    <button class="mac-menu-item" type="button" data-action="safari:contact">전화 · 이메일</button>
+    <button class="mac-menu-item" type="button" data-action="safari:contact">Profile &amp; Contact</button>
+    <button class="mac-menu-item" type="button" data-action="safari:making">제작기 (AI 협업)</button>
   </div>
   <div class="mac-menu" id="ctxMenu" hidden>
     <button class="mac-menu-item" type="button" data-action="win:finder">Finder로 모든 파일 보기</button>
     <button class="mac-menu-item" type="button" data-action="win:settings">배경화면 변경…</button>
     <div class="mac-menu-sep"></div>
-    <button class="mac-menu-item" type="button" data-action="safari:about">About 최여경</button>
-    <button class="mac-menu-item" type="button" data-action="win:preview">경력기술서.pdf</button>
+    <button class="mac-menu-item" type="button" data-action="safari:contact">Profile &amp; Contact</button>
+    <button class="mac-menu-item" type="button" data-action="win:sticky">스티커 메모</button>
   </div>
 
   <!-- Control Center Popover -->
@@ -669,20 +670,20 @@
             <div>
               <h3 class="pc-sec-title">학력 · 자격</h3>
               <ul class="pc-simple-list">
-                <li><strong>남서울대학교 스포츠비즈니스학과</strong><span>2017.02 ~ 2021.02 · 졸업 (3.69/4.5)</span></li>
-                <li><strong>스포츠경영관리사</strong><span>2018.12 · 한국산업인력공단</span></li>
-                <li><strong>2종보통운전면허</strong><span>2019.08 · 경찰청</span></li>
+                <li><strong>남서울대학교 스포츠비즈니스학과</strong><span>17.02 ~ 21.02 · 졸업 (3.69/4.5)</span></li>
+                <li><strong>2종보통운전면허</strong><span>19.08 · 경찰청</span></li>
+                <li><strong>스포츠경영관리사</strong><span>18.12 · 한국산업인력공단</span></li>
               </ul>
             </div>
             <div>
-              <h3 class="pc-sec-title">대학 대외활동 (6건)</h3>
+              <h3 class="pc-sec-title">대외활동 (6건)</h3>
               <ul class="pc-simple-list">
-                <li><strong>학과 학생회 부학생회장</strong><span>2020.02 ~ 2020.12</span></li>
-                <li><strong>학과 학생회 편집부장</strong><span>2019.02 ~ 2019.12</span></li>
-                <li><strong>대학 홍보기자단</strong><span>2018.04 ~ 2020.12</span></li>
-                <li><strong>CUFA 홍보기획팀</strong><span>2018.02 ~ 2019.12</span></li>
-                <li><strong>아산FC 명예기자</strong><span>2018.02 ~ 2018.12</span></li>
-                <li><strong>고용노동부 강소기업 서포터즈</strong><span>2018.06 ~ 2018.08</span></li>
+                <li><strong>학과 학생회 부학생회장</strong><span>20.02 ~ 20.12</span></li>
+                <li><strong>학과 학생회 편집부장</strong><span>19.02 ~ 19.12</span></li>
+                <li><strong>대학 홍보기자단</strong><span>18.04 ~ 20.12</span></li>
+                <li><strong>충청권대학축구동아리 연맹 홍보기획팀</strong><span>18.02 ~ 19.12</span></li>
+                <li><strong>고용노동부 청년강소기업 서포터즈</strong><span>18.06 ~ 18.08</span></li>
+                <li><strong>충남아산FC 명예기자</strong><span>18.02 ~ 18.12</span></li>
               </ul>
             </div>
           </div>
@@ -1031,6 +1032,45 @@
   </div>
 
   <div class="mac-toast" id="macToast" role="status" aria-live="polite"></div>
+
+  <!-- Mini Contact Popover Modal (triggered from Q&A "연락하기" & top menu) -->
+  <div class="mini-modal-backdrop" id="contactPopover" hidden>
+    <div class="mini-modal-card" role="dialog" aria-modal="true" aria-label="연락처">
+      <div class="mini-modal-head">
+        <strong>최여경 · 연락처</strong>
+        <button class="mini-modal-close" type="button" id="closeContactPop" aria-label="닫기">✕</button>
+      </div>
+      <div class="mini-modal-rows">
+        <div class="mini-modal-row">
+          <div><small>PHONE</small><strong class="selectable">010-4998-6414</strong></div>
+          <div class="pc-contact-btns">
+            <a class="mac-btn mac-btn--primary mac-btn--sm" href="sms:01049986414?body=%5B%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%EB%AC%B8%EC%9D%98%5D%20%EC%B5%9C%EC%97%AC%EA%B2%BD%20%EB%8B%98%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%EB%A5%BC%20%EB%B3%B4%EA%B3%A0%20%EC%97%B0%EB%9D%BD%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.">문자</a>
+            <a class="mac-btn mac-btn--secondary mac-btn--sm" href="tel:01049986414">전화</a>
+            <button class="mac-btn mac-btn--secondary mac-btn--sm" type="button" data-copy="010-4998-6414" data-copy-label="전화번호">복사</button>
+          </div>
+        </div>
+        <div class="mini-modal-row">
+          <div><small>EMAIL</small><strong class="selectable">hymka78@naver.com</strong></div>
+          <div class="pc-contact-btns">
+            <a class="mac-btn mac-btn--primary mac-btn--sm" href="mailto:hymka78@naver.com?subject=%5B%EB%A9%B4%EC%A0%91%2F%EC%BB%A4%ED%94%BC%EC%B1%97%20%EC%A0%9C%EC%95%88%5D%20%EC%B5%9C%EC%97%AC%EA%B2%BD%20%EB%8B%98%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%EA%B4%80%EB%A0%A8&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20%EC%B5%9C%EC%97%AC%EA%B2%BD%20%EB%8B%98.%0A%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%EB%A5%BC%20%EC%9D%B8%EC%83%81%20%EA%B9%8A%EA%B2%8C%20%EB%B3%B4%EA%B3%A0%20%EC%97%B0%EB%9D%BD%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.%0A%0A-%20%ED%9A%8C%EC%82%AC%2F%ED%8C%80%3A%20%0A-%20%EB%AC%B8%EC%9D%98%20%EB%82%B4%EC%9A%A9%3A%20">메일</a>
+            <button class="mac-btn mac-btn--secondary mac-btn--sm" type="button" data-copy="hymka78@naver.com" data-copy-label="이메일">복사</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shutdown / Goodbye Overlay (triggered from top menu "종료하기") -->
+  <div class="shutdown-overlay" id="shutdownOverlay" hidden>
+    <div class="shutdown-card">
+      <p class="shutdown-emoji">👋</p>
+      <h3>열어 봐 주셔서 감사합니다</h3>
+      <p>5년 차 PR 매니저 최여경의 포트폴리오를<br>끝까지 봐 주셔서 고맙습니다.</p>
+      <div class="shutdown-btns">
+        <button class="mac-btn mac-btn--primary" type="button" id="reopenPortfolioBtn">다시 열기</button>
+      </div>
+    </div>
+  </div>
 
   <!-- ===================== iOS MOBILE CHROME (< 768px only) ===================== -->
   <header class="ios-statusbar" aria-label="모바일 상단 바">

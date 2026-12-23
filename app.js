@@ -963,15 +963,28 @@
       });
     }
     collect(TREE_DATA);
-    setTimeout(function () {
-      queue.forEach(function (src, i) {
-        setTimeout(function () {
+    // Polite idle queue: wait 2s after initial paint, then load 2 images at a time
+    function startQueue() {
+      var idx = 0;
+      var active = 0;
+      var MAX_CONCURRENT = 2;
+      function pump() {
+        while (active < MAX_CONCURRENT && idx < queue.length) {
+          var src = queue[idx++];
+          active++;
           var im = new Image();
           im.decoding = 'async';
+          im.onload = im.onerror = function () { active--; pump(); };
           im.src = src;
-        }, i * 60);
-      });
-    }, 500);
+        }
+      }
+      pump();
+    }
+    if (window.requestIdleCallback) {
+      setTimeout(function () { window.requestIdleCallback(startQueue, { timeout: 2000 }); }, 1500);
+    } else {
+      setTimeout(startQueue, 2000);
+    }
   })();
 
   document.addEventListener('click', function (e) {

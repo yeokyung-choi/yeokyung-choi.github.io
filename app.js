@@ -1595,6 +1595,22 @@
       try { window.close(); } catch (err) {}
       return;
     }
+    if (e.target.closest('#mpnCopyBtn')) {
+      var cbtn = $('#mpnCopyBtn');
+      var shareUrl = 'https://yeokyung-choi.github.io/';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareUrl).catch(function () {});
+      }
+      if (cbtn) {
+        cbtn.textContent = '링크 복사 완료! ✓';
+        cbtn.classList.add('is-copied');
+        setTimeout(function () {
+          cbtn.textContent = '포트폴리오 링크 복사';
+          cbtn.classList.remove('is-copied');
+        }, 2200);
+      }
+      return;
+    }
     if (e.target.closest('#reopenPortfolioBtn')) {
       var ov2 = $('#shutdownOverlay');
       if (ov2) ov2.hidden = true;

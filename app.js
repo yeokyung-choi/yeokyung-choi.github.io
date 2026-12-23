@@ -1098,9 +1098,9 @@
         '<div class="ios-notes-topbar">' +
           '<span class="ios-notes-back">‹ 메모</span>' +
           '<span class="ios-notes-date">자주 묻는 질문 · Q&amp;A</span>' +
-          '<button class="ios-notes-done" type="button" data-open-contact-pop="1">연락하기</button>' +
+          '<span class="ios-notes-spacer" aria-hidden="true"></span>' +
         '</div>' +
-        '<h3 class="ios-notes-title">최여경 Q&amp;A</h3>' +
+        '<h3 class="ios-notes-title">Q&amp;A</h3>' +
         '<div class="qa-list ios-notes-list">' +
           QA_ITEMS.map(function (item, idx) {
             return '<details class="qa-item ios-notes-item"' + (idx === 0 ? ' open' : '') + '>' +

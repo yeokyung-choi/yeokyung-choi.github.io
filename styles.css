@@ -460,7 +460,9 @@ html[data-theme="dark"] .cc-card {
 .desk-icon-label {
   font-size: 11.5px;
   font-weight: 600;
-  color: #ffffff;
+  color: #1f252d;
+  background: rgba(255, 255, 255, 0.62);
+  text-shadow: none;
   text-align: center;
   line-height: 1.25;
   padding: 2px 7px;
@@ -472,6 +474,7 @@ html[data-theme="dark"] .cc-card {
   word-break: keep-all;
 }
 .desk-icon.is-selected .desk-icon-label {
+  color: #ffffff;
   background: var(--accent);
   text-shadow: none;
 }
@@ -3918,6 +3921,8 @@ a.fql-media-card:hover .fql-media-frame { border-color: var(--accent, #2f6b55); 
   margin-bottom: 10px;
   border-bottom: 0.5px solid #e5e5ea;
 }
+.ios-notes-spacer { width: 48px; flex-shrink: 0; }
+.qa-answer { word-break: keep-all; }
 .ios-notes-back {
   font-size: 15px;
   font-weight: 600;

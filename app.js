@@ -758,7 +758,7 @@
     if (node.isEsgCustom) {
       ql.innerHTML =
         '<div class="fql-card fql-esg-custom">' +
-          '<h4 class="fql-esg-title">' + displayName + '</h4>' +
+          '<h4 class="fql-esg-title">' + titleEmoji + displayName + '</h4>' +
           tagsHtml +
           bodyHtml +
           '<div class="fql-esg-clip">' +
@@ -799,7 +799,23 @@
       mediaHtml = '<div class="fql-doc-icon">' + (node.type === 'folder' ? '🏢' : (node.type === 'pdf' ? '📰' : '📄')) + '</div>';
     }
 
-    var copyHtml = node.copy ? '<div class="fql-copy-headline">“' + node.copy + '”</div>' : '';
+    var titleEmojiMap = {
+      'doc-hke-1': '🏆 ',
+      'doc-hkb-3': '🤝 ',
+      'doc-hkp-3': '🌍 ',
+      'doc-hke-4': '🌱 ',
+      'doc-kpga-1': '📊 ',
+      'doc-sign-1': '✍️ ',
+      'doc-feat-2': '🐍 ',
+      'doc-feat-3': '🩳 ',
+      'ev-barager': '🍺 ',
+      'ev-yeon': '🏆 ',
+      'ev-awards': '✨ ',
+      'ev-announce': '🎤 ',
+      'ev-allstar': '⛳ '
+    };
+    var titleEmoji = titleEmojiMap[node.id] || '';
+    var copyHtml = node.copy ? '<div class="fql-copy-headline">' + titleEmoji + '“' + node.copy + '”</div>' : '';
 
     var videoHtml = '';
     if (node.video) {
@@ -873,12 +889,23 @@
       return;
     }
 
+    if (node.isEvent) {
+      ql.innerHTML =
+        '<div class="fql-card fql-card--event">' +
+          copyHtml +
+          mediaHtml +
+          bodyHtml +
+          videoHtml +
+          pressHtml +
+        '</div>';
+      return;
+    }
+
     ql.innerHTML =
       '<div class="fql-card">' +
-        '<h4>' + displayName + '</h4>' +
+        '<h4 class="fql-doc-title">' + titleEmoji + displayName + '</h4>' +
         tagsHtml +
         mediaHtml +
-        copyHtml +
         bodyHtml +
         videoHtml +
         dutiesHtml +

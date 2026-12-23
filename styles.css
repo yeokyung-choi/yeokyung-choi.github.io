@@ -4258,6 +4258,22 @@ a.fql-media-card:hover .fql-media-frame { border-color: var(--accent, #2f6b55); 
   object-position: center 0% !important;
   max-height: 230px !important;
 }
+.fql-doc-title,
+.fql-esg-title {
+  font-size: 17.5px !important;
+  font-weight: 800 !important;
+  line-height: 1.35 !important;
+  letter-spacing: -0.025em !important;
+  color: #141922 !important;
+}
+.fql-card--event .fql-copy-headline {
+  font-size: 18px !important;
+  font-weight: 800 !important;
+  line-height: 1.35 !important;
+  letter-spacing: -0.025em !important;
+  color: #141922 !important;
+  margin: 0 0 2px !important;
+}
 
 /* Pixel Art Making-of Showcase Card (v13.3) */
 .mk-pixel-wrap {

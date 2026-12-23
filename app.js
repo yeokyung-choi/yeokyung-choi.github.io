@@ -729,7 +729,7 @@
       }).join('');
       ql.innerHTML =
         '<div class="fql-card fql-dm-overview">' +
-          '<div class="dm-title-row"><h4 class="dm-overview-title">KPGA 공식 SNS 채널 운영</h4><span class="dm-title-icons">' + igSvg + ytSvg + '</span></div>' +
+          '<div class="dm-title-row"><h4 class="dm-overview-title">📌 KPGA 공식 SNS 채널 운영</h4><span class="dm-title-icons">' + igSvg + ytSvg + '</span></div>' +
           '<div class="fql-ev-grid">' + rowsHtml + '</div>' +
           '<div class="ba-hint">※ 가운데 선을 좌우로 움직여 Before / After를 비교해 보세요.</div>' +
           '<div class="ba-grid">' +
@@ -854,7 +854,7 @@
     if (node.isDmFormat) {
       ql.innerHTML =
         '<div class="fql-card' + (node.isDmDoc ? ' fql-card--doc' : '') + '">' +
-          '<h4 class="dm-overview-title">' + displayName + '</h4>' +
+          '<h4 class="dm-overview-title">📌 ' + displayName + '</h4>' +
           mediaHtml +
           bodyHtml +
           pressHtml +

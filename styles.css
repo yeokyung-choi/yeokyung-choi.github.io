@@ -4311,16 +4311,16 @@ a.fql-media-card:hover .fql-media-frame { border-color: var(--accent, #2f6b55); 
 }
 .mk-pixel-title {
   position: absolute;
-  top: 9%;
+  top: 10.5%;
   left: 50%;
   transform: translateX(-50%);
-  width: 90%;
+  width: 92%;
   text-align: center;
   z-index: 3;
   margin: 0;
-  font-size: clamp(20px, 3vw, 28px);
+  font-size: clamp(19px, 2.7vw, 26px);
   font-weight: 800;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.025em;
   color: #1a212c;
 }
 .mk-pixel-sub {
@@ -4378,12 +4378,12 @@ a.fql-media-card:hover .fql-media-frame { border-color: var(--accent, #2f6b55); 
 .mk-pb--ai::after {
   background: #1d2430;
 }
-.mk-pb-1 { left: 9%; top: 34%; animation-delay: 0s; }
-.mk-pb-2 { left: 20%; top: 29%; animation-delay: 0.55s; }
-.mk-pb-3 { left: 31%; top: 35%; animation-delay: 1.1s; }
-.mk-pb-4 { right: 24%; top: 33%; animation-delay: 0.3s; }
-.mk-pb-5 { right: 13%; top: 28%; animation-delay: 0.9s; }
-.mk-pb-6 { right: 5%; top: 36%; animation-delay: 1.45s; }
+.mk-pb-1 { left: 16%; top: 30%; animation-delay: 0s; }
+.mk-pb-2 { left: 26%; top: 26%; animation-delay: 0.55s; }
+.mk-pb-3 { left: 34%; top: 34%; animation-delay: 1.1s; }
+.mk-pb-4 { right: 23%; top: 33%; animation-delay: 0.3s; }
+.mk-pb-5 { right: 13%; top: 27%; animation-delay: 0.9s; }
+.mk-pb-6 { right: 5%; top: 35%; animation-delay: 1.45s; }
 
 @keyframes mkFloat {
   0%, 100% { transform: translateY(0); }

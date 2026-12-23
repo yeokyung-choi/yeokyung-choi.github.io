@@ -1541,10 +1541,22 @@
     var inlineYt = e.target.closest('[data-yt-inline]');
     if (inlineYt) {
       var sid = inlineYt.getAttribute('data-yt-inline');
-      var frame = inlineYt.querySelector('.fql-media-frame');
-      if (frame && !frame.querySelector('iframe')) {
-        frame.innerHTML = '<iframe class="fql-inline-short-ifr" src="https://www.youtube.com/embed/' + sid + '?autoplay=1&rel=0&playsinline=1" title="' + (inlineYt.getAttribute('data-yt-title') || 'Shorts') + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+      var stitle = inlineYt.getAttribute('data-yt-title') || 'YouTube Shorts';
+      var smodal = $('#shortsModal');
+      var sframe = $('#shortsModalFrame');
+      if (smodal && sframe) {
+        $('#shortsModalTitle').textContent = stitle;
+        $('#shortsModalExt').setAttribute('href', 'https://www.youtube.com/shorts/' + sid);
+        sframe.innerHTML = '<iframe src="https://www.youtube.com/embed/' + sid + '?autoplay=1&controls=0&rel=0&playsinline=1" title="' + stitle.replace(/"/g, '&quot;') + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+        smodal.hidden = false;
       }
+      return;
+    }
+    if (e.target.closest('#shortsModalClose') || (e.target.id === 'shortsModal')) {
+      var sm = $('#shortsModal');
+      var sf = $('#shortsModalFrame');
+      if (sm) sm.hidden = true;
+      if (sf) sf.innerHTML = '';
       return;
     }
     var popOpen = e.target.closest('[data-open-contact-pop], #qaContactPopTrigger');

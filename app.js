@@ -1180,7 +1180,7 @@
     { title: 'KPGA 최초 다큐 [온 앤 오프 그린]', sub: 'Digital Marketing · 김비오 · 김홍택', target: 'doc:sns:dm-doc' },
     { title: '예능형 기획 콘텐츠', sub: 'Digital Marketing · 4편', target: 'doc:sns:dm-skills' },
     { title: 'Profile & Contact (경력 · 연락처)', sub: 'Safari · 이력 · 대외활동 · 연락처', target: 'safari:contact' },
-    { title: '제작기 (AI 협업 과정)', sub: 'Safari · v1 → v13 PM × AI 협업기', target: 'safari:making' },
+    { title: 'making · AI 제작기', sub: 'Safari · 비개발자, AI와 협업으로 웹사이트 만들다!', target: 'safari:making' },
     { title: '자주 묻는 질문 (Q&A)', sub: 'Q&A 메모장 · 4문 4답', target: 'win:notes' },
     { title: '첫 화면 스티커 메모', sub: '인사말 · 바로가기', target: 'win:sticky' }
   ];
@@ -1474,7 +1474,7 @@
     if (parts[0] === 'safari') {
       ['finder', 'photos', 'preview', 'notes', 'sticky', 'settings'].forEach(function (w) { closeWin(w); });
       showSafari(parts[1], null);
-      if (titleEl) titleEl.textContent = parts[1] === 'making' ? '제작기 (AI 협업)' : (parts[1] === 'contact' ? 'Profile & Contact' : (IOS_TITLES[parts[1]] || ''));
+      if (titleEl) titleEl.textContent = parts[1] === 'making' ? 'making' : (parts[1] === 'contact' ? 'Profile & Contact' : (IOS_TITLES[parts[1]] || ''));
     } else if (parts[0] === 'finder') {
       ['safari', 'photos', 'preview', 'notes', 'sticky', 'settings'].forEach(function (w) { closeWin(w); });
       var folderMap = { pr: 'pr', events: 'events', sns: 'sns' };

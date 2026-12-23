@@ -1421,14 +1421,26 @@
     var parts = spec.split(':');
     var titleEl = $('#iosAppTitle');
     if (parts[0] === 'safari') {
+      ['finder', 'photos', 'preview', 'notes', 'sticky', 'settings'].forEach(function (w) { closeWin(w); });
       showSafari(parts[1], null);
-      if (titleEl) titleEl.textContent = IOS_TITLES[parts[1]] || '';
+      if (titleEl) titleEl.textContent = parts[1] === 'making' ? '제작기 (AI 협업)' : (parts[1] === 'contact' ? 'Profile & Contact' : (IOS_TITLES[parts[1]] || ''));
+    } else if (parts[0] === 'finder') {
+      ['safari', 'photos', 'preview', 'notes', 'sticky', 'settings'].forEach(function (w) { closeWin(w); });
+      var folderMap = { pr: 'pr', events: 'events', sns: 'sns' };
+      var fk = folderMap[parts[1]] || 'pr';
+      currentFinderFolder = fk;
+      expandedFolders[fk] = true;
+      selectedTreeId = fk === 'pr' ? 'pr-hankook' : fk;
+      openWin('finder', false);
+      renderFinder();
+      var titleMap = { pr: 'PR', events: 'Events', sns: 'Digital Marketing' };
+      if (titleEl) titleEl.textContent = titleMap[fk] || 'Finder';
     } else if (parts[0] === 'win') {
-      ['safari', 'finder', 'photos', 'preview', 'notes', 'settings'].forEach(function (w) {
+      ['safari', 'finder', 'photos', 'preview', 'notes', 'sticky', 'settings'].forEach(function (w) {
         if (w !== parts[1]) closeWin(w);
       });
       openWin(parts[1], false);
-      if (titleEl) titleEl.textContent = IOS_TITLES[parts[1]] || '';
+      if (titleEl) titleEl.textContent = parts[1] === 'notes' ? 'Q&A' : (parts[1] === 'sticky' ? '메모' : (IOS_TITLES[parts[1]] || ''));
     }
   }
 

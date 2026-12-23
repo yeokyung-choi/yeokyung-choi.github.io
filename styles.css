@@ -1946,7 +1946,7 @@ html[data-theme="dark"] .dock-sep { background: rgba(255, 255, 255, 0.20); }
 /* ================= RESPONSIVE MOBILE: AUTHENTIC iOS 18 HOME + APPS (< 768px) ================= */
 @media (max-width: 767px) {
   html, body, .desktop {
-    background: #141923 !important;
+    background: #eaedf0 !important;
   }
 
   /* Hide macOS desktop chrome on mobile; keep wallpaper visible behind iOS Home Screen! */
@@ -1980,8 +1980,8 @@ html[data-theme="dark"] .dock-sep { background: rgba(255, 255, 255, 0.20); }
   }
   .desktop.ios-at-home .ios-time,
   .desktop.ios-at-home .ios-sys-icons {
-    color: #ffffff;
-    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+    color: #1d1d1f;
+    text-shadow: none;
   }
   .ios-sb-left { display: flex; align-items: center; gap: 6px; min-width: 72px; }
   .ios-home-back {
@@ -4298,4 +4298,12 @@ a.fql-media-card:hover .fql-media-frame { border-color: var(--accent, #2f6b55); 
   .fql-media-grid--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .ft-header, .ft-row { grid-template-columns: 1fr 78px; }
   .ft-kind { display: none; }
+  .ios-app-label { color: #1d1d1f !important; text-shadow: none !important; font-weight: 600 !important; }
+  .ios-sq-safari { background: linear-gradient(155deg, #4da6ff, #0a6cff); }
+  .ios-sq-qa { background: linear-gradient(155deg, #34c759, #1f9d47); }
+  .ba-slider { touch-action: none; }
+  #win-finder .win-body { padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
+  #win-safari .win-body, #win-notes .win-body, #win-sticky .win-body { padding-bottom: calc(22px + env(safe-area-inset-bottom)); }
+  .ios-widget-info strong small { font-size: 11px; font-weight: 500; color: #6e6e73; margin-left: 4px; }
+  .shorts-modal-card { width: min(92vw, 370px); }
 }

@@ -467,7 +467,7 @@
           children: [
             {
               id: 'doc-hke-1', type: 'doc', name: '[수상] 제52회 국가품질경영대회 대통령 표창 등 8점 수상', date: '2026.11.26', shortDate: '26.11', kind: '보도자료', tag: '국가 포상',
-              img: 'assets/hk_quality_award.jpg',
+              img: 'assets/hk_quality_award.jpg', imgClass: 'fql-img--top',
               pressImg: 'assets/press_hk_quality.jpg', pressLabel: '언론 노출',
               articleUrl: 'https://n.news.naver.com/mnews/article/014/0005610020?sid=101', articleLabel: '주요 기사 보기 ↗',
               point: '단순 수상 소식이 아닌 대통령·장관 표창 강조를 통해 ‘국가 단위 품질 경영 성과’로 포지셔닝.',
@@ -572,7 +572,7 @@
           concept: '서울 한국프레스센터에서 대한민국 1호 프로골퍼 故 연덕춘 고문의 1941년 일본오픈 기록 정정 및 복원 트로피를 공개한 역사 복원 행사',
           role: '행사 운영·사회자 시나리오 작성, 언론 초청 및 취재 지원, 방송·지면 보도 확산 연계',
           result: 'KBS · SBS · MBN 등 주요 방송과 함께 다수 주요 매체 보도',
-          video: 'assets/ev_yeon_news.mp4', videoPoster: 'assets/poster_yeon_news.jpg', videoLabel: '방송 뉴스 · 48초 (음성 포함)',
+          video: 'assets/ev_yeon_news.mp4', videoPoster: 'assets/poster_yeon_news.jpg', videoLabel: '방송 뉴스 · SBS 뉴스 (0:48)',
           pressImg: 'assets/press_ev_yeon_naver.jpg', pressLabel: '언론 노출',
           articleUrl: 'https://biz.heraldcorp.com/article/10552132', articleEmbed: true, articleLabel: '주요 기사 보기'
         },
@@ -593,7 +593,7 @@
           concept: '대회 최종라운드 1번 홀 티잉 구역에서 8~12세 어린이가 선수의 이름과 주요 성적을 직접 호명하는 팬 친화형 오프닝 프로그램 (골프존 오픈 · KPGA 경북오픈 등 운영)',
           role: '프로그램 기획 및 운영 전반<br>SNS 모집·보호자 동의 접수, 선발·개별 안내, 당일 비표·현장 리허설·선수단 기념촬영 진행, 사후 보도·SNS 콘텐츠 연계',
           result: '가족 단위 관람객 유입 · 방송 중계 및 보도자료·SNS 바이럴 콘텐츠 확보',
-          video: 'assets/ev_announce_kids.mp4', videoPoster: 'assets/poster_announce_kids.jpg', videoLabel: '현장 영상 (29초 · 음성 포함)',
+          video: 'assets/ev_announce_kids.mp4', videoPoster: 'assets/poster_announce_kids.jpg', videoLabel: '2025 골프존 오픈 FR 중계 영상',
           pressImg: 'assets/press_ev_announce_naver.jpg', pressLabel: '언론 노출',
           articleUrl: 'https://www.yna.co.kr/view/AKR20251002138700007', articleEmbed: true, articleLabel: '주요 기사 보기'
         },
@@ -861,13 +861,24 @@
       return;
     }
 
+    if (isCompany) {
+      ql.innerHTML =
+        '<div class="fql-card">' +
+          mediaHtml +
+          '<h4>' + displayName + '</h4>' +
+          '<div class="fql-meta">' + node.team + ' · ' + node.date + '</div>' +
+          bodyHtml +
+          dutiesHtml +
+        '</div>';
+      return;
+    }
+
     ql.innerHTML =
       '<div class="fql-card">' +
-        mediaHtml +
+        '<h4>' + displayName + '</h4>' +
         tagsHtml +
-        (node.isEvent ? '' : '<h4>' + displayName + '</h4>') +
+        mediaHtml +
         copyHtml +
-        (isCompany ? '<div class="fql-meta">' + node.team + ' · ' + node.date + '</div>' : '') +
         bodyHtml +
         videoHtml +
         dutiesHtml +
@@ -904,9 +915,9 @@
         var arrow = isFolder ? '<span class="ft-arrow">' + (isOpen ? '▾' : '▸') + '</span>' : '<span class="ft-arrow ft-arrow--empty"></span>';
         var ico = isFolder ? (isOpen ? '📂' : '📁') : (n.type === 'pdf' ? '📰' : '📄');
         rows.push(
-          '<div class="ft-row ' + (isSel ? 'is-selected' : '') + (isFolder ? ' is-folder' : '') + '" data-tree-id="' + n.id + '" style="padding-left:' + pad + 'px">' +
+          '<div class="ft-row ' + (isSel ? 'is-selected' : '') + (isFolder ? ' is-folder' : ' is-doc') + '" data-tree-id="' + n.id + '" style="padding-left:' + pad + 'px">' +
             '<span class="ft-name">' + arrow + '<span class="ft-ico">' + ico + '</span><span class="ft-label">' + n.name + '</span></span>' +
-            '<span class="ft-date">' + (isFolder ? n.date : '') + '</span>' +
+            (isFolder ? '<span class="ft-date">' + n.date + '</span>' : '') +
           '</div>'
         );
         if (isFolder && isOpen && n.children) walk(n.children, depth + 1);

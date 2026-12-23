@@ -490,13 +490,12 @@
               url: 'https://www.hankooktire.com/kr/ko/company/media-list/media-detail.633899.html', urlLabel: '원문보기'
             },
             {
-              id: 'doc-hke-4', type: 'doc', name: '[ESG] 타이어가 만드는 선순환… 환경과 지역사회를 잇다', date: '2026.12.14', shortDate: '26.12', kind: '기획자료', tag: 'ESG · 평판',
+              id: 'doc-hke-4', type: 'doc', name: '[ESG] 타이어가 만드는 선순환… 환경과 지역사회를 잇다', date: '2026.12.14', shortDate: '26.12', kind: '기획자료', tag: 'ESG',
               isEsgCustom: true,
               pressImg: 'assets/press_hk_esg_metro.jpg',
               outlet: '메트로신문',
               articleUrl: 'https://m.metroseoul.co.kr/article/20261214500020', articleLabel: '기사 보기 ↗',
-              point: '2025/26 ESG 보고서·금산공장 자가소비형 태양광·FIA 3-Star 등 한국타이어의 친환경, ESG 성과를 기획자료로 구조화 및 언론사 피칭',
-              reader: 'hk_esg_pitch', readerLabel: '원문보기'
+              point: '2025/26 ESG 보고서·금산공장 자가소비형 태양광·FIA 3-Star 등 한국타이어의 친환경, ESG 성과를 기획자료로 구조화 및 언론사 피칭'
             }
           ]
         },
@@ -553,7 +552,7 @@
         {
           id: 'ev-barager', type: 'doc', name: '한국타이어 ‘B라거 제로’ 포토콜', isEvent: true,
           imgs: ['assets/ev_barager_1.jpg', 'assets/ev_barager_2.jpg'],
-          copy: '타이어와 맥주 사이에 ‘안전운전’ 한 줄을 끼워 넣었습니다.',
+          copy: '타이어와 맥주 사이에 ‘안전운전’을 넣었습니다.',
           concept: '타이어 브랜드와 무알콜 맥주(0.00%)를 ‘안전운전’ 메시지로 연결한 이색 협업 포토콜',
           role: '컨셉·동선 기획, 사진부 취재요청문·협업사 보도자료 작성 및 배포, 현장 미디어 응대',
           result: '사진부 17개사 참석 · 총 108건 보도<br>(지면 4 · 온라인 104 / 사진부 59 · 산업부 39 · 유통 10)',
@@ -640,9 +639,9 @@
           articleUrl: 'https://www.sportsseoul.com/news/read/1568294', articleEmbed: true, articleLabel: '주요 기사 보기'
         },
         {
-          id: 'dm-doc', type: 'doc', name: 'KPGA 최초 다큐 [온 앤 오프 그린]', isEvent: true, isDmFormat: true,
-          concept: '중계·하이라이트로만 소비되던 선수들을, 경기 밖 서사와 고민이 담긴 브랜드 콘텐츠로 확장한 KPGA 최초 오리지널 다큐멘터리',
-          role: '기획안 작성, 출연 선수 섭외·질문지 구성, 촬영 현장 동행, 티저·본편 인스타그램 릴스 확산',
+          id: 'dm-doc', type: 'doc', name: 'KPGA 최초 다큐 [온 앤 오프 그린]', isEvent: true, isDmFormat: true, isDmDoc: true,
+          concept: '중계·하이라이트로만 소비되던 선수들을 경기 밖 서사가 담긴 브랜드 콘텐츠로 확장한 KPGA 최초 오리지널 다큐멘터리<br>• <strong>김비오 편</strong>: PGA 콘페리투어 도전기와 연계해 해외 무대에 도전하는 선수의 서사 조명<br>• <strong>김홍택 편</strong>: 스크린과 필드를 오가며 활약하는 선수의 매력을 조명하고, 개막전 스폰서 행사 현장까지 연계해 추가 콘텐츠 확산',
+          role: '기획안 검토, 질문지 검토, 사진·영상 자료 수급 및 제공, 인스타그램 콘텐츠 확산',
           result: 'KPGA 최초 다큐멘터리 시리즈 포맷 정착 · 대표 선수 팬덤 강화 및 장기 소비 콘텐츠 확보',
           mediaItems: [
             { src: 'assets/yt_doc_2.jpg', title: '김비오 · 끊임없는 도전 (34:15)', ytId: '0wEgBHL-o_I', url: 'https://youtu.be/0wEgBHL-o_I', aspect: '16 / 9' },
@@ -771,7 +770,7 @@
     }
 
     if (node.mediaItems && node.mediaItems.length) {
-      mediaHtml = '<div class="fql-media-grid fql-media-grid--' + (node.mediaCols || 3) + '">' +
+      mediaHtml = '<div class="fql-media-grid fql-media-grid--' + (node.mediaCols || 3) + (node.isDmDoc ? ' is-dm-doc-grid' : '') + '">' +
         node.mediaItems.map(function (m) {
           var playOverlay = m.ytId ? '<span class="fql-play-badge" aria-hidden="true">▶</span>' : '';
           var inner = '<div class="fql-media-frame" style="aspect-ratio:' + (m.aspect || '16 / 9') + ';"><img src="' + m.src + '" alt="' + m.title + '">' + playOverlay + '</div>' +
@@ -813,7 +812,10 @@
     if (node.ytEmbed) {
       videoHtml += '<div class="fql-video-wrap">' +
         '<span class="fql-press-label">' + (node.ytEmbed.label || '방송 보도 영상') + '</span>' +
-        '<div class="fql-yt-inline"><iframe src="https://www.youtube.com/embed/' + node.ytEmbed.id + '?rel=0" title="' + node.ytEmbed.title + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>' +
+        '<button class="fql-yt-facade" type="button" data-yt-facade="' + node.ytEmbed.id + '" data-yt-title="' + node.ytEmbed.title.replace(/"/g, '&quot;') + '" aria-label="' + node.ytEmbed.title.replace(/"/g, '&quot;') + ' 재생">' +
+          '<img src="https://img.youtube.com/vi/' + node.ytEmbed.id + '/hqdefault.jpg" alt="' + node.ytEmbed.title.replace(/"/g, '&quot;') + '" loading="lazy">' +
+          '<span class="fql-yt-facade-play" aria-hidden="true">▶</span>' +
+        '</button>' +
       '</div>';
     }
 
@@ -850,7 +852,7 @@
 
     if (node.isDmFormat) {
       ql.innerHTML =
-        '<div class="fql-card">' +
+        '<div class="fql-card' + (node.isDmDoc ? ' fql-card--doc' : '') + '">' +
           '<h4 class="dm-overview-title">' + displayName + '</h4>' +
           mediaHtml +
           bodyHtml +
@@ -1010,6 +1012,23 @@
       var tab = parts[1];
       if (tab !== 'making' && tab !== 'contact') tab = 'making';
       showSafari(tab, null);
+    } else if (target.indexOf('doc:') === 0) {
+      var docParts = target.split(':');
+      var folderKey = docParts[1];
+      var nodeId = docParts[2];
+      currentFinderFolder = folderKey;
+      if (folderKey === 'pr') {
+        finderExpanded.pr = true;
+        finderExpanded['pr-hankook'] = nodeId && nodeId.indexOf('doc-hk') === 0;
+        finderExpanded['pr-kpga'] = nodeId && (nodeId.indexOf('doc-kpga') === 0 || nodeId.indexOf('doc-sign') === 0 || nodeId.indexOf('doc-feat') === 0);
+      } else if (folderKey === 'events') {
+        finderExpanded.events = true;
+      } else if (folderKey === 'sns') {
+        finderExpanded.sns = true;
+      }
+      selectedTreeId = nodeId;
+      renderFinder();
+      openWin('finder', true);
     } else if (target.indexOf('case:') === 0) {
       finderExpanded.events = true;
       selectedTreeId = 'ev-' + target.split(':')[1];
@@ -1116,22 +1135,31 @@
       '</div>';
   }
 
-  /* ---------- Spotlight Search (⌘K) ---------- */
+  /* ---------- Spotlight Search (⌘K · v13.0 synced) ---------- */
   var spotlightIndex = [
-    { title: 'About 최여경', sub: 'Safari · 소개 및 핵심 지표', target: 'safari:about' },
-    { title: 'B라거 제로 포토콜', sub: 'Events · 사진부 17개 · 커버리지 100건+', target: 'case:barager' },
-    { title: '故 연덕춘 고문 기록 정정', sub: 'Events · 보도 80건+ · 방송 뉴스', target: 'case:yeon' },
-    { title: 'KPGA 제네시스 대상 시상식', sub: 'Events · 400~500명 총괄', target: 'case:awards' },
-    { title: 'KPGA 팬 이벤트', sub: 'Events · 구단 리그 · 올스타전', target: 'case:fans' },
-    { title: '기업 PR 보도자료 (한국타이어)', sub: 'PR · 월 20건+ · 기사 4선', target: 'safari:pr:corp' },
-    { title: '스포츠 PR 보도자료 (KPGA)', sub: 'PR · 연 60회 · 기사 4선', target: 'safari:pr:sport' },
-    { title: '인스타그램 성장 (8천→3만)', sub: 'SNS · 3.75배 (+275%↑)', target: 'safari:sns' },
-    { title: '경력 · 학력 · 자격', sub: 'Safari · Career', target: 'safari:career' },
-    { title: '연락처 (010-4998-6414)', sub: 'Safari · Contact', target: 'safari:contact' },
-    { title: '경력기술서.pdf 미리보기', sub: '미리보기 앱', target: 'win:preview' },
-    { title: '현장 사진 아카이브 (33장)', sub: '사진 앱', target: 'win:photos' },
-    { title: '작업 메모 · 인사이트', sub: '메모 앱', target: 'win:notes' },
-    { title: '배경화면 · 다크모드 설정', sub: '시스템 설정', target: 'win:settings' }
+    { title: '한국타이어앤테크놀로지(주) PR', sub: 'Finder · PR · 보도자료 4건', target: 'doc:pr:pr-hankook' },
+    { title: '국가품질경영대회 대통령 표창', sub: 'PR · 한국타이어 · 수상', target: 'doc:pr:doc-hkp-1' },
+    { title: '롯데웰푸드 졸음번쩍 껌 콜라보', sub: 'PR · 한국타이어 · 브랜드 콜라보', target: 'doc:pr:doc-hkp-2' },
+    { title: 'IAA 트랜스포테이션 2026 성료', sub: 'PR · 한국타이어 · 글로벌 전시', target: 'doc:pr:doc-hkp-3' },
+    { title: '타이어가 만드는 선순환 (ESG)', sub: 'PR · 한국타이어 · 기획자료', target: 'doc:pr:doc-hke-4' },
+    { title: '(주)한국프로골프투어 PR', sub: 'Finder · PR · 보도자료 4건', target: 'doc:pr:pr-kpga' },
+    { title: '2025 시즌 KPGA 투어 총 결산', sub: 'PR · KPGA · 투어 결산', target: 'doc:pr:doc-kpga-1' },
+    { title: '2025 렉서스 마스터즈 조인식', sub: 'PR · KPGA · 조인식', target: 'doc:pr:doc-sign-1' },
+    { title: '을사년 ‘푸른 뱀의 해’ 뱀띠 선수', sub: 'PR · KPGA · 신년 기획', target: 'doc:pr:doc-feat-2' },
+    { title: '군산CC 오픈 역대 최초 반바지 허용', sub: 'PR · KPGA · 화제성 기획', target: 'doc:pr:doc-feat-3' },
+    { title: '한국타이어 ‘B라거 제로’ 포토콜', sub: 'Events · 총 108건 보도 · MBN 뉴스7', target: 'doc:events:ev-barager' },
+    { title: '故 연덕춘 고문 기록 복원 행사', sub: 'Events · KBS·SBS·MBN 보도', target: 'doc:events:ev-yeon' },
+    { title: '2022~2025 KPGA 제네시스 대상 시상식', sub: 'Events · 4년 연속 개최 · 생방송', target: 'doc:events:ev-awards' },
+    { title: 'KPGA 어나운스 키즈', sub: 'Events · 유소년 체험 프로그램', target: 'doc:events:ev-announce' },
+    { title: 'KPGA 프로골프 구단리그', sub: 'Events · 구단 창설 · 올스타전', target: 'doc:events:ev-allstar' },
+    { title: 'KPGA 공식 SNS 채널 운영', sub: 'Digital Marketing · Before/After', target: 'doc:sns:dm-overview' },
+    { title: '중계 영상 기반 숏폼 (100만 조회)', sub: 'Digital Marketing · 숏폼 3종', target: 'doc:sns:dm-shorts' },
+    { title: 'KPGA 최초 다큐 [온 앤 오프 그린]', sub: 'Digital Marketing · 김비오 · 김홍택', target: 'doc:sns:dm-doc' },
+    { title: '예능형 기획 콘텐츠', sub: 'Digital Marketing · 4편', target: 'doc:sns:dm-skills' },
+    { title: 'Profile & Contact (경력 · 연락처)', sub: 'Safari · 이력 · 대외활동 · 연락처', target: 'safari:contact' },
+    { title: '제작기 (AI 협업 과정)', sub: 'Safari · v1 → v13 PM × AI 협업기', target: 'safari:making' },
+    { title: '자주 묻는 질문 (Q&A)', sub: 'Q&A 메모장 · 4문 4답', target: 'win:notes' },
+    { title: '첫 화면 스티커 메모', sub: '인사말 · 바로가기', target: 'win:sticky' }
   ];
 
   function openSpotlight() {
@@ -1545,9 +1573,12 @@
   };
 
   function openReaderEmbed(url, label, extHref, isWeb) {
+    var wrap = $('#readerEmbedWrap');
+    var isKpga = /kpga\.co\.kr/i.test(url || '');
     $('#readerStatic').hidden = true;
-    $('#readerEmbedWrap').hidden = false;
-    $('#readerEmbedWrap').classList.toggle('is-scaled-web', !!isWeb);
+    wrap.hidden = false;
+    wrap.classList.toggle('is-scaled-web', !!isWeb && !isKpga);
+    wrap.classList.toggle('is-scaled-kpga', isKpga);
     $('#readerUrl').textContent = label || url;
     $('#readerExtLink').setAttribute('href', extHref || url);
     $('#readerIframe').setAttribute('src', url);
@@ -1555,6 +1586,16 @@
   }
 
   document.addEventListener('click', function (e) {
+    var facade = e.target.closest('[data-yt-facade]');
+    if (facade) {
+      var fid = facade.getAttribute('data-yt-facade');
+      var ftitle = facade.getAttribute('data-yt-title') || 'YouTube';
+      var box = document.createElement('div');
+      box.className = 'fql-yt-inline';
+      box.innerHTML = '<iframe src="https://www.youtube.com/embed/' + fid + '?autoplay=1&rel=0" title="' + ftitle + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+      facade.replaceWith(box);
+      return;
+    }
     var inlineYt = e.target.closest('[data-yt-inline]');
     if (inlineYt) {
       var sid = inlineYt.getAttribute('data-yt-inline');

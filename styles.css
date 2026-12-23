@@ -3466,8 +3466,10 @@ html[data-theme="dark"] .sticky-win {
   display: inline-flex;
   align-items: center;
   gap: 3px;
+  font-family: inherit;
   font-size: 11px;
   font-weight: 700;
+  line-height: 1.2;
   color: #0a6cff;
   text-decoration: none;
 }
@@ -4016,7 +4018,7 @@ a.fql-media-card:hover .fql-media-frame { border-color: var(--accent, #2f6b55); 
 .ba-foot-b { color: var(--text-tertiary); }
 .ba-foot-a { color: var(--accent-ink, #2f6b55); }
 
-/* Scaled web iframe for kpga.co.kr / newsrooms (v11.1) */
+/* Scaled web iframe for kpga.co.kr / newsrooms (v13.0) */
 .reader-embed-wrap.is-scaled-web iframe {
   width: 128.2%;
   height: 128.2%;
@@ -4024,9 +4026,230 @@ a.fql-media-card:hover .fql-media-frame { border-color: var(--accent, #2f6b55); 
   transform: scale(0.78);
   transform-origin: 0 0;
 }
+.reader-embed-wrap.is-scaled-kpga iframe {
+  width: 161.3%;
+  height: 161.3%;
+  min-height: 760px;
+  transform: scale(0.62);
+  transform-origin: 0 0;
+}
 
-/* In-place Short video iframe */
-.fql-inline-short-ifr { width: 100%; height: 100%; border: 0; display: block; background: #000; }
+/* YouTube lightweight facade (Events faster load) */
+.fql-yt-facade {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  padding: 0;
+  border: 0.5px solid var(--border-subtle);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #0d1016;
+  cursor: pointer;
+}
+.fql-yt-facade img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.fql-yt-facade:hover img { transform: scale(1.02); opacity: 0.9; }
+.fql-yt-facade-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 52px;
+  height: 36px;
+  border-radius: 10px;
+  background: rgba(220, 28, 28, 0.92);
+  color: #fff;
+  font-size: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 3px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+/* Larger documentary thumbnails & relaxed spacing (v13.0) */
+.fql-card--doc { gap: 14px; }
+.fql-media-grid.is-dm-doc-grid {
+  gap: 12px;
+  margin-top: 2px;
+}
+.fql-media-grid.is-dm-doc-grid .fql-media-frame {
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.12);
+}
+.fql-media-grid.is-dm-doc-grid .fql-media-cap {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 8px 10px 9px;
+}
+
+/* Conversational Making-of Tab (v13.0) */
+.mk2-hero {
+  background: linear-gradient(135deg, rgba(244, 246, 249, 0.96), rgba(232, 236, 242, 0.92));
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 16px;
+  padding: 24px 26px 20px;
+  margin-bottom: 18px;
+}
+.mk2-hero h2 {
+  margin: 6px 0 10px;
+  font-size: 26px;
+  line-height: 1.24;
+  letter-spacing: -0.025em;
+  color: #12161d;
+}
+.mk2-lead {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #3f4754;
+}
+.mk2-cycle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px dashed rgba(15, 23, 42, 0.14);
+  font-size: 11.5px;
+  color: #46505e;
+}
+.mk2-cycle span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  font-weight: 600;
+}
+.mk2-cycle span strong { color: #0a6cff; font-weight: 800; }
+.mk2-cycle i { font-style: normal; color: #94a0b0; font-size: 11px; }
+
+.mk2-thread {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.mk2-step {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 14px;
+  padding: 14px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.mk2-step-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+  font-size: 13px;
+  color: #161b22;
+}
+.mk2-badge {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #0a6cff;
+  background: rgba(10, 108, 255, 0.1);
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+.mk2-row { display: flex; }
+.mk2-row.is-me { justify-content: flex-start; }
+.mk2-row.is-ai { justify-content: flex-end; }
+.mk2-bubble {
+  max-width: 82%;
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-size: 12.5px;
+  line-height: 1.58;
+}
+.mk2-row.is-me .mk2-bubble {
+  background: #f1f4f9;
+  color: #1b222c;
+  border-bottom-left-radius: 4px;
+}
+.mk2-row.is-ai .mk2-bubble {
+  background: #1d2430;
+  color: #eef2f7;
+  border-bottom-right-radius: 4px;
+}
+.mk2-bubble p { margin: 3px 0 0; }
+.mk2-bubble code {
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-size: 11px;
+  background: rgba(255, 255, 255, 0.16);
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+.mk2-who {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  opacity: 0.72;
+}
+
+.mk2-roles {
+  margin-top: 18px;
+  background: #f7f9fc;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 16px;
+  padding: 18px 20px;
+}
+.mk2-roles-title {
+  margin: 0 0 12px;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #5b6677;
+}
+.mk2-roles-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.mk2-role-card {
+  background: #fff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.mk2-role-card strong {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 8px;
+  color: #161b22;
+}
+.mk2-role-card.is-human strong { color: #0a6cff; }
+.mk2-role-card ul {
+  margin: 0;
+  padding-left: 16px;
+  font-size: 12px;
+  line-height: 1.65;
+  color: #3f4754;
+}
+.mk2-closing {
+  margin: 14px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid rgba(15, 23, 42, 0.07);
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: #2f3846;
+  text-align: center;
+}
 
 /* Press link styled as button for iframe articles */
 .fql-press-link--btn {
@@ -4034,7 +4257,11 @@ a.fql-media-card:hover .fql-media-frame { border-color: var(--accent, #2f6b55); 
   border: 0;
   background: transparent;
   padding: 0;
-  font: inherit;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #0a6cff;
   cursor: pointer;
 }
 

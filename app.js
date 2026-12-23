@@ -758,7 +758,7 @@
     if (node.isEsgCustom) {
       ql.innerHTML =
         '<div class="fql-card fql-esg-custom">' +
-          '<h4 class="fql-esg-title">' + titleEmoji + displayName + '</h4>' +
+          '<h4 class="fql-esg-title">📌 ' + displayName + '</h4>' +
           tagsHtml +
           bodyHtml +
           '<div class="fql-esg-clip">' +

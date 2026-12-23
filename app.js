@@ -799,22 +799,7 @@
       mediaHtml = '<div class="fql-doc-icon">' + (node.type === 'folder' ? '🏢' : (node.type === 'pdf' ? '📰' : '📄')) + '</div>';
     }
 
-    var titleEmojiMap = {
-      'doc-hke-1': '🏆 ',
-      'doc-hkb-3': '🤝 ',
-      'doc-hkp-3': '🌍 ',
-      'doc-hke-4': '🌱 ',
-      'doc-kpga-1': '📊 ',
-      'doc-sign-1': '✍️ ',
-      'doc-feat-2': '🐍 ',
-      'doc-feat-3': '🩳 ',
-      'ev-barager': '🍺 ',
-      'ev-yeon': '🏆 ',
-      'ev-awards': '✨ ',
-      'ev-announce': '🎤 ',
-      'ev-allstar': '⛳ '
-    };
-    var titleEmoji = titleEmojiMap[node.id] || '';
+    var titleEmoji = (node.isEvent || node.type === 'doc') ? '📌 ' : '';
     var copyHtml = node.copy ? '<div class="fql-copy-headline">' + titleEmoji + '“' + node.copy + '”</div>' : '';
 
     var videoHtml = '';

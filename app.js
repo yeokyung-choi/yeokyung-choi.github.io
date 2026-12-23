@@ -5,7 +5,7 @@
 (function () {
   'use strict';
 
-  var STORAGE_WALL = 'yk_os_wallpaper';
+  var STORAGE_WALL = 'yk_os_wallpaper_v132';
   var STORAGE_THEME = 'yk_os_theme';
 
   /* ---------- All 33 Real Photos Inventory ---------- */
